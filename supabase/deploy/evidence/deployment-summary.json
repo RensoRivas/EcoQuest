@@ -1,0 +1,51 @@
+{
+  "projectRef": "stbdmqbhjwwzixivehdn",
+  "deploymentApplied": true,
+  "finalReview": "paused",
+  "migrations": 7,
+  "tables": 34,
+  "tablesWithRls": 34,
+  "views": 4,
+  "functions": 38,
+  "policies": 39,
+  "triggers": 37,
+  "constraints": 176,
+  "indexes": 68,
+  "invariants": {
+    "executed": 8,
+    "passed": 8,
+    "failed": 0
+  },
+  "pending": [
+    "Final table/column privilege review: information_schema returned null; inspect pg_catalog ACLs in a subsequent authorized read-only review"
+  ],
+  "localProcessingErrors": 1,
+  "remoteSqlErrorsObserved": 0,
+  "users": 0,
+  "storageObjects": 0,
+  "privateBuckets": 3,
+  "apiDeclaredDifferencesAfter": 0,
+  "automaticTableCrudGrantsForPostgres": 0,
+  "defaultTableGrantsUnchanged": true,
+  "protectedSourceFiles": 99,
+  "changedMigrations": 0,
+  "changedProtectedSource": 0,
+  "backups": [
+    {
+      "file": "ddl.sql",
+      "bytes": 3178,
+      "sha256": "0ba5f4a5c40876dc90ae031d28ec5148767c20900d1c741100b2583d2157b62d"
+    },
+    {
+      "file": "config-workdir/supabase/config.jsonc",
+      "bytes": 19488,
+      "sha256": "88d2cb7bd0c549dc6a5174bb0747c8fbea71d792152f9ff467207b8a930e3977"
+    },
+    {
+      "file": "config-preview.log",
+      "bytes": 9752,
+      "sha256": "01d7116c7bdda8ac32ea25afcb2a75468fa75ea8febc14c367ef7fac0cba619f"
+    }
+  ],
+  "fullRestoreTested": false
+}

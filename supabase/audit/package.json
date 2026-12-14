@@ -1,0 +1,10 @@
+{
+  "name": "ecoquest-sql-audit",
+  "private": true,
+  "type": "module",
+  "description": "Isolated PostgreSQL audit tools; not Flutter dependencies or production services",
+  "dependencies": {
+    "embedded-postgres": "17.7.0-beta.15",
+    "pg": "8.16.3"
+  }
+}

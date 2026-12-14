@@ -1,0 +1,48 @@
+{
+  "catalog": {
+    "tables": "34",
+    "tables_without_rls": "0",
+    "views": "4",
+    "functions": "38",
+    "policies": "39",
+    "triggers": "37"
+  },
+  "buckets": [
+    {
+      "id": "ecoquest-avatars",
+      "public": false,
+      "file_size_limit": 5242880,
+      "allowed_mime_types": [
+        "image/jpeg",
+        "image/png",
+        "image/webp"
+      ]
+    },
+    {
+      "id": "ecoquest-ecopoints",
+      "public": false,
+      "file_size_limit": 5242880,
+      "allowed_mime_types": [
+        "image/jpeg",
+        "image/png",
+        "image/webp"
+      ]
+    },
+    {
+      "id": "ecoquest-rewards",
+      "public": false,
+      "file_size_limit": 5242880,
+      "allowed_mime_types": [
+        "image/jpeg",
+        "image/png",
+        "image/webp"
+      ]
+    }
+  ],
+  "protectedSourceFiles": 99,
+  "changedSource": [],
+  "checkedMigrations": 7,
+  "changedMigrations": [],
+  "stagedCopiesMatch": true,
+  "api": "http://127.0.0.1:55421"
+}

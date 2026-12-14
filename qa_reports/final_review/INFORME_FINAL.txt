@@ -1,0 +1,146 @@
+REVISIÓN FINAL FOCALIZADA DE ECOQUEST
+Proyecto: E:\EcoQuest\ecoquest
+Fecha de referencia: 2026-12-11, America/Lima.
+
+1. GPS: DIAGNÓSTICO Y CORRECCIÓN
+Se reprodujo la diferencia en el mismo emulador, con ubicación activa y permiso
+concedido: el proveedor combinado de Google con precisión media agotó el plazo;
+LocationManager de Android con precisión alta devolvió -13.5199983, -71.9699983
+en 3999 ms y declaró 5 m de precisión. Esto aísla el fallo a la ruta del proveedor
+combinado en este entorno; no demuestra su causa interna en Google Play Services.
+Se cambió LocationService para usar LocationManager en Android, sin depender de
+la precisión de red o del diálogo externo de Google. Se acota la petición de
+posición a 20 segundos y se traducen timeout, permiso revocado, servicio apagado
+y errores de plataforma a mensajes recuperables para las pantallas existentes.
+No se muestran posiciones antiguas como si fueran una medición nueva.
+La prueba del servicio corregido pasó, también con Wi-Fi y datos móviles apagados.
+Las coordenadas fueron suministradas al proveedor GPS del emulador; no son una
+medición de satélites en un teléfono físico. No se garantiza señal en interiores.
+Evidencias: gps_diagnostic.jsonl, native_gps_final.jsonl, native_permissions.jsonl.
+
+2. PERMISOS ANDROID
+El manifest ya contiene INTERNET, ACCESS_FINE_LOCATION y ACCESS_COARSE_LOCATION.
+No fue necesario modificarlo. Se comprobó el estado efectivo en Android API 37.
+Se probaron en el sistema real: denegación mediante el diálogo Android sin cierre
+inesperado, permiso solo aproximado (preciso revocado), permiso preciso, GPS
+apagado y recuperación. La ubicación aproximada produjo coordenadas aproximadas,
+sin exigir al usuario conceder precisión fina. Los permisos de ubicación y redes
+se restauraron al finalizar. La denegación permanente también conserva su prueba
+local de regresión; ese caso específico no se reprodujo con el diálogo nativo.
+Evidencias: permission_dialog.xml, coarse_permissions.txt,
+permissions_procedure.log, native_permissions.jsonl.
+
+3. GALERÍA, ALMACENAMIENTO Y VISUALIZACIÓN
+Se abrió Photo Picker real de Android desde EcopointPhotoService.choose, se
+seleccionó y confirmó una fotografía y se copió al directorio persistente de
+documentos. No se sustituyó el selector ni el servicio por un adaptador falso.
+El archivo persistido tiene 685992 bytes y se decodificó/renderizó mediante el
+componente EcopointPhoto, sin caer en la imagen provisional. Tras detener y
+reiniciar el proceso, la ruta seguía disponible y la imagen volvió a renderizarse.
+La concesión del selector se limita a las fotos elegidas; no se añadió acceso
+general al almacenamiento ni permisos de galería innecesarios.
+Evidencias: gallery_window.xml, gallery_selected.xml,
+native_media_network.jsonl y native_photo_restart.jsonl.
+La cámara no forma parte de esta comprobación de galería.
+
+4. OPENSTREETMAP EN INTERNET Y COORDENADAS
+Se utilizó NetworkTileProvider real por HTTPS contra tile.openstreetmap.org,
+sin teselas falsas y con caché de disco desactivada en la prueba. Se observaron
+dos teselas decodificadas inicialmente y cuatro tras recuperar la conexión.
+Se comprobaron los tres marcadores de los ecopuntos locales de demostración:
+latitud/longitud del marcador coinciden con las del modelo, y pulsar el marcador
+selecciona el ecopunto correspondiente. Esto verifica la representación de los
+datos; no certifica que los ecopuntos simulados existan físicamente en Cusco.
+Evidencia: native_media_network.jsonl, eventos QA_OSM_ONLINE y QA_OSM_RECOVERED.
+
+5. REGRESIONES DE LOS TRES ERRORES ANTERIORES
+Los tres casos de test/qa_regression_test.dart pasaron nuevamente, tanto en la
+ejecución focalizada como en la batería completa:
+- Registro: el servicio rechaza entradas inválidas antes de crear una cuenta.
+- Saldo inconsistente: se rechaza al cargar un historial cuyos canjes superan
+  los créditos verificados, sin sobrescribir el registro original.
+- Favoritos: dos modificaciones concurrentes conservan ambas actualizaciones.
+Evidencias: gps_regressions.jsonl y tests_final.jsonl.
+Se añadieron seis casos locales de GPS: elección del proveedor Android, timeout,
+revocación del permiso, servicio apagado, error nativo y petición que nunca
+responde. Esta última termina al superar el límite, sin esperar un temporizador
+real en la prueba. No se modificaron los tres arreglos anteriores.
+
+6. SIN CONEXIÓN Y RECUPERACIÓN
+Se apagaron realmente Wi-Fi y datos móviles del emulador. Con caché de memoria
+limpiada y caché de disco desactivada, las peticiones OSM fallaron por DNS y el
+mapa mostró el aviso existente y Reintentar; los marcadores seguían disponibles.
+Sin red se cargaron guía, ecopuntos, agenda y EcoPuntos locales, y se guardó un
+favorito. Al reactivar ambas redes y pulsar Reintentar, volvieron a descargarse
+y decodificarse teselas y desapareció el aviso. No hubo excepciones Flutter
+sin gestionar en ese flujo. El GPS nativo también funcionó sin Internet.
+El prototipo no incluye un paquete de mapas offline: las teselas nuevas necesitan
+Internet. La caché disponible no equivale a una descarga completa de Cusco.
+Evidencias: network_procedure.log, native_media_network.jsonl,
+native_permissions.jsonl. Los errores SocketException impresos durante la
+desconexión son fallos de red inducidos y atendidos, no pruebas fallidas.
+
+7. CONSERVACIÓN Y RESPALDO
+No se desinstaló EcoQuest ni se borraron sus datos. Todas las pruebas Android se
+ejecutaron con --no-uninstall. Se creó y validó previamente un tar binario de
+shared_prefs, app_flutter y files: emulator_before.tar, 126525952 bytes.
+SHA-256 del respaldo:
+8D9E37BC4F70A9C1F55D1E20CF0449891E47802FD3AD08BA842D43A9E12A7541
+Las 7 entradas anteriores de preferencias permanecieron sin cambios; las dos
+fotografías originales mantuvieron exactamente su SHA-256. Las pruebas nuevas
+utilizaron claves QA separadas y añadieron una fotografía, sin reemplazar fotos
+previas. Los archivos temporales/señales QA se conservaron; no se ejecutó limpieza
+destructiva. Evidencias: backup_members.txt, backup_sha256.txt, preservation.json
+y photo_preservation.json. Esta conservación se refiere al estado existente al
+iniciar ESTA revisión; no recupera datos perdidos en la auditoría anterior.
+
+8. ARCHIVOS CAMBIADOS Y LÍMITES
+Código de aplicación modificado: lib/services/location_service.dart.
+Pruebas modificadas: test/location_service_test.dart.
+Nuevas pruebas: integration_test/gps_diagnostic_test.dart,
+integration_test/native_media_network_test.dart,
+integration_test/native_photo_restart_test.dart,
+integration_test/native_permissions_test.dart.
+Se reutilizó integration_test/native_location_test.dart y el almacén QA existente.
+No se cambió el diseño, los módulos previos, autenticación, dependencias,
+Gradle, NDK ni el manifest Android. No se añadió ningún servicio externo.
+No se modificó E:\ATARAXIA.
+La verificación nativa está limitada al emulador Android API 37. Queda pendiente
+una comprobación manual de GPS en un teléfono físico. La denegación permanente
+se probó localmente, y no se afirma cobertura nativa de todas las combinaciones
+de versiones Android, fabricantes y ajustes. No se ejecutó cámara ni release.
+
+9. EJECUCIÓN E INVENTARIO
+Resultados finales, hash y ruta del APK: summary.json y cierre de este informe.
+Inventario individual de pruebas ejecutadas: test_inventory.json.
+Se excluyen cargadores ocultos y tearDownAll; los reintentos focalizados no se
+suman otra vez a los casos de la batería completa. Los siete casos Android
+incluyen el diagnóstico comparativo de proveedores (uno), GPS corregido (uno),
+galería/mapas/desconexión (tres), persistencia de foto (uno) y permisos (uno).
+El diagnóstico comparativo pasó por su comprobación del GPS nativo; el timeout
+del proveedor combinado original sigue documentado, no se presenta como éxito.
+Las pruebas de galería y permisos requieren interacción del host y señales de
+control; no son pruebas desatendidas de CI. drive_permissions.ps1 conserva el
+procedimiento de permisos y restaura los estados en finally. Un identificador
+QA_RUN_ID nuevo evita mezclar nuevas ejecuciones con los datos actuales.
+
+CIERRE: RESULTADOS EXACTOS DE ESTA REVISIÓN
+flutter analyze: aprobado, sin observaciones (6,0 s). analyze_final.log.
+flutter test: 156 casos aprobados, 0 fallidos, 0 omitidos (107,015 s).
+Integración Android focalizada: 7 casos aprobados, 0 fallidos, 0 omitidos.
+TOTAL EJECUTADO: 163 casos distintos, 163 aprobados, 0 fallidos.
+PENDIENTE MANUAL: 1 comprobación de GPS en teléfono Android físico.
+Esta pendiente no es un test omitido por Flutter ni se cuenta como aprobado.
+El alcance actual del emulador quedó verificado; no se extiende esta aprobación
+a sensores físicos, todas las versiones Android ni a las limitaciones no
+probadas descritas arriba. La batería inicial focalizada de 12 casos está
+incluida en los 156 locales y no se suma de nuevo.
+
+flutter build apk --debug: aprobado (33,0 s). apk_final.log.
+APK normal, entrada lib/main.dart; no es un ejecutor de integración.
+RUTA EXACTA: E:\EcoQuest\ecoquest\build\app\outputs\flutter-apk\app-debug.apk
+TAMAÑO: 245792306 bytes.
+SHA-256: D4AC34063638CB06CD93B155DD8D407E031278371D4498B01618EC5C1E13D2A4
+Instalación final con adb install -r -t: Success, sin desinstalar.
+Comprobación posterior a instalar: 0 preferencias previas modificadas.
+Evidencias: install_final.log, preservation_after_install.log, summary.json.

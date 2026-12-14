@@ -1,0 +1,49 @@
+{
+  "projectRef": "stbdmqbhjwwzixivehdn",
+  "readOnly": true,
+  "acl": {
+    "passed": 27,
+    "failed": 0
+  },
+  "authReads": {
+    "executed": 6,
+    "passed": 6,
+    "failed": 0
+  },
+  "observedAuthUsers": 1,
+  "results": [
+    {
+      "id": "AUTHREAD01",
+      "name": "Authenticated can read all five fields used by Flutter",
+      "result": "passed"
+    },
+    {
+      "id": "AUTHREAD02",
+      "name": "Anon has no own-schema identity/role reads",
+      "result": "passed"
+    },
+    {
+      "id": "AUTHREAD03",
+      "name": "Service role matches the restrictive schema ACL design",
+      "result": "passed"
+    },
+    {
+      "id": "AUTHREAD04",
+      "name": "Authenticated cannot update identity, account status or role columns",
+      "result": "passed"
+    },
+    {
+      "id": "AUTHREAD05",
+      "name": "Profile and role SELECT policies restrict access to owner or admin",
+      "result": "passed"
+    },
+    {
+      "id": "AUTHREAD06",
+      "name": "Existing Auth users have provisioned profile, role and points account",
+      "result": "passed"
+    }
+  ],
+  "realUserJwtTestExecuted": false,
+  "invitationConsumed": false,
+  "appLaunched": false
+}

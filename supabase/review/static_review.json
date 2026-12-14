@@ -1,0 +1,101 @@
+﻿{
+    "date":  "2026-12-13",
+    "scope":  "static checks only; NOT a PostgreSQL grammar compiler or runtime validation",
+    "sqlExecuted":  false,
+    "connectedToSupabaseProject":  false,
+    "migrations":  7,
+    "domainTables":  31,
+    "internalTables":  3,
+    "views":  4,
+    "apiFunctions":  15,
+    "totalFunctions":  38,
+    "sourceFilesCompared":  108,
+    "sourceFilesChanged":  [
+                               "E:\\EcoQuest\\ecoquest\\android\\app\\src\\main\\java\\io\\flutter\\plugins\\GeneratedPluginRegistrant.java"
+                           ],
+    "checks":  {
+                   "ordered_filenames":  true,
+                   "no_unresolved_placeholder":  true,
+                   "transaction_wrappers":  true,
+                   "paired_dollar_quote_tags":  true,
+                   "unique_table_names":  true,
+                   "unique_function_names_no_overloads":  true,
+                   "rls_enabled_before_first_commit":  true,
+                   "all_views_invoker":  true,
+                   "no_anon_public_service_role_grants":  true,
+                   "no_broad_grants":  true,
+                   "no_storage_record_mutation":  true,
+                   "api_functions_authorize_and_pin_path":  true,
+                   "admin_functions_require_admin_actor":  true,
+                   "all_api_function_bodies_scanned":  true,
+                   "api_execute_whitelist_complete":  true,
+                   "qualified_function_calls_resolved":  true,
+                   "flutter_and_android_unchanged":  false
+               },
+    "tables":  [
+                   "ecoquest.profiles",
+                   "ecoquest.user_roles",
+                   "ecoquest.photo_assets",
+                   "ecoquest.waste_materials",
+                   "ecoquest.material_groups",
+                   "ecoquest.material_group_members",
+                   "ecoquest.collection_materials",
+                   "ecoquest.collection_recommendations",
+                   "ecoquest.ecopoints",
+                   "ecoquest.ecopoint_acceptance",
+                   "ecoquest.ecopoint_hours",
+                   "ecoquest.ecopoint_recommendations",
+                   "ecoquest.ecopoint_photos",
+                   "ecoquest.favorites",
+                   "ecoquest.guide_education",
+                   "ecoquest.guide_categories",
+                   "ecoquest.guide_accepted_waste",
+                   "ecoquest.guide_warnings",
+                   "ecoquest.collection_sectors",
+                   "ecoquest.collection_slots",
+                   "ecoquest.collection_requests",
+                   "ecoquest.collection_status_events",
+                   "ecoquest.collection_activities",
+                   "ecoquest.gamification_settings",
+                   "ecoquest.points_steps",
+                   "ecoquest.gamification_levels",
+                   "ecoquest.reward_categories",
+                   "ecoquest.rewards",
+                   "ecoquest.reward_redemptions",
+                   "ecoquest.point_accounts",
+                   "ecoquest.point_entries",
+                   "ecoquest_private.import_batches",
+                   "ecoquest_private.legacy_id_map",
+                   "ecoquest_private.role_audit"
+               ],
+    "migrationHashes":  [
+                            {
+                                "Path":  "E:\\EcoQuest\\ecoquest\\supabase\\migrations\\20261213000100_domain.sql",
+                                "Hash":  "941A1CE4676112D3C438510D0F63CD3C3EBD54BC83EE171CD473AC8E2FF0A2F4"
+                            },
+                            {
+                                "Path":  "E:\\EcoQuest\\ecoquest\\supabase\\migrations\\20261213000200_integrity_and_auth.sql",
+                                "Hash":  "EF10B3804784A73E01AEA0F0D70D03D55BC90A1F78AA2C103CDC57684EE37E44"
+                            },
+                            {
+                                "Path":  "E:\\EcoQuest\\ecoquest\\supabase\\migrations\\20261213000300_transactional_api.sql",
+                                "Hash":  "C53BE5995A5C529C50F2171167A20CCF618FDACEC33BC1A935758AFFC3D9834A"
+                            },
+                            {
+                                "Path":  "E:\\EcoQuest\\ecoquest\\supabase\\migrations\\20261213000400_content_and_photos_api.sql",
+                                "Hash":  "3038640A12C380EE2AED2AEBB71023D6B33B8C89B67F7C45B4DE0A51B5BFACA5"
+                            },
+                            {
+                                "Path":  "E:\\EcoQuest\\ecoquest\\supabase\\migrations\\20261213000500_rls_and_read_models.sql",
+                                "Hash":  "2F54BA324B2FE33BB9C90E346F3F3B15316FD7E79FC5B07D8B030EF7ABD7DDC1"
+                            },
+                            {
+                                "Path":  "E:\\EcoQuest\\ecoquest\\supabase\\migrations\\20261213000600_storage.sql",
+                                "Hash":  "7E8F5C5BD0898021BDF60B7EE19C9C4B2352D4BE8DB51BEE77BB725AC9F99771"
+                            },
+                            {
+                                "Path":  "E:\\EcoQuest\\ecoquest\\supabase\\migrations\\20261213000700_reference_data.sql",
+                                "Hash":  "B12C8236889C5E4951524B54131377FAE094FE1FD673F19228B74B45C3DA45AC"
+                            }
+                        ]
+}

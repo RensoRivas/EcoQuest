@@ -1,0 +1,190 @@
+AUDITORÍA TÉCNICA Y FUNCIONAL DE ECOQUEST
+Proyecto: E:\EcoQuest\ecoquest
+Fecha de referencia: 11 de diciembre de 2026, America/Lima.
+
+ALCANCE Y CRITERIO
+Revisión de lib/models, lib/services, lib/screens, lib/widgets, rutas, tema,
+dependencias y almacenamiento. Ejecución de pruebas unitarias, widgets e
+integración Android. No se modificó el diseño visual, Gradle, NDK ni ATARAXIA.
+Los resultados corresponden a los casos ejecutados; no certifican todos los
+dispositivos, datos posibles ni un sistema de producción.
+
+RESULTADOS DE EJECUCIÓN
+flutter pub get: aprobado. Evidencia: pub_get_final.log.
+flutter analyze: sin observaciones. Evidencia: analyze_final.log.
+flutter test: 150 casos, 150 aprobados, 0 fallidos, 0 omitidos.
+Inventario individual: test_inventory.json; salida: tests_final.jsonl.
+No se cuentan como pruebas los cargadores ocultos ni tearDownAll.
+Integración Android y APK: véanse los resultados consolidados al final.
+La batería local contiene 53 casos unitarios/de servicios y 97 de widgets.
+Se añadieron 18 casos locales respecto de los 132 iniciales.
+
+ERRORES COMPROBADOS Y CORREGIDOS
+1. PrototypeSession.register aceptaba entradas inválidas si se invocaba el
+   servicio directamente. Se reutilizaron los validadores antes de registrar.
+2. Un historial con canjes superiores a créditos verificados se cargaba y
+   después provocaba una excepción al calcular el saldo. Ahora se valida al
+   cargar y se devuelve un error controlable por las pantallas existentes,
+   preservando el JSON original. No se inventan créditos ni se borra el historial.
+3. Dos cambios concurrentes de favoritos podían sobrescribirse. Se serializaron
+   las operaciones y se comprueba la sesión antes de leer y guardar.
+Los tres casos tienen regresiones que fallaron antes y pasaron tras el arreglo.
+Evidencias previas: regressions_before_fix.jsonl y favorites_before_fix.jsonl.
+Además, una prueba antigua de cierre de sesión tocaba un botón fuera de la
+pantalla: se añadió desplazamiento en la prueba. No era un fallo de logout.
+La batería inicial tuvo 132 casos: 131 aprobados y ese caso fallido.
+Se corrigió un comentario del almacén: también contiene direcciones y
+coordenadas de solicitudes, sin cifrado propio; nunca guarda contraseñas.
+
+ARQUITECTURA Y PERSISTENCIA
+AppServices inyecta una sesión compartida, repositorios y adaptadores de
+ubicación, fotos, mapas y preferencias. Las pantallas usan modelos y componentes
+compartidos; las rutas protegen la ausencia de sesión y las vistas/servicios
+restringen las acciones administrativas comprobadas.
+Los repositorios mantienen JSON versionado local, validan entradas y notifican
+a las pantallas. Las pruebas verifican errores de escritura, reintentos y datos
+dañados sin sobrescritura silenciosa. La serialización protege operaciones
+concurrentes dentro de la instancia del repositorio, no varios dispositivos.
+Los puntos se derivan de recolecciones completadas y con peso validado. Los
+canjes y stock se guardan juntos en el registro de EcoPuntos; operationId evita
+descontar dos veces la misma operación. Saldo disponible e histórico son distintos.
+Las fotografías se copian al almacenamiento de documentos de la aplicación.
+
+FUNCIONALIDADES VERIFICADAS EN PRUEBAS LOCALES
+- Registro, validaciones, credenciales del prototipo, roles y cierre de sesión.
+- Ecopuntos: registro, edición por secciones, validaciones, fotos mediante
+  adaptador de prueba, coordenadas, búsqueda, favoritos y controles por rol.
+- Guía: cinco materiales, selección, edición administrativa, residuos,
+  advertencias, persistencia y vista ciudadana sin controles de modificación.
+- Recolección: formulario, conservación de datos al programar, calendario,
+  horarios, cupos, reservas concurrentes, duplicados y fechas pasadas.
+- Estados: confirmación, en camino, cancelación con motivo, liberación de cupos,
+  validación de peso y prohibición de una segunda acreditación.
+- EcoPuntos: saldo compartido con inicio, acumulado, canjes, historial y niveles.
+- Recompensas: saldo insuficiente, agotamiento de stock, último cupo concurrente,
+  precio actualizado, desactivación, edición obsoleta, entrega e idempotencia.
+- Historial: filtros, periodo, aislamiento de ciudadanos y acceso administrativo.
+- Perfil: nombre, foto, cancelar edición, rol inmutable, contraseña simulada,
+  indicadores de ciudadano/administrador y cierre de sesión.
+- Interfaces: casos con teclado, pantallas pequeñas y texto ampliado; para
+  guía, EcoPuntos, catálogo/historial y perfil se probaron 320x568, 412x915 y
+  1024x768. No hubo desbordamientos en esos casos. No es una comparación
+  visual píxel a píxel contra capturas de referencia.
+
+COBERTURA ANDROID Y PENDIENTES
+Emulador conectado: emulator-5554, Android API 37. No dispositivo físico.
+ecoquest_flow_test.dart usa la aplicación y preferencias nativas con claves QA
+aisladas. Comprueba registro/login, roles, alta/edición de ecopunto, archivo de
+foto, guía compartida, reserva, solicitud, estados, peso validado, puntos,
+perfil, contraseña, canje, historial y rechazo de funciones administrativas.
+Resultado observado del flujo: crédito 1000, canje 100, saldo 900, stock 14,
+una sola solicitud y un solo canje pese a reintentar. android_flow.jsonl.
+El reloj de recolección se inyecta para avanzar al horario de validación; no se
+espera un día real. Su valor predeterminado en la aplicación no cambia.
+La galería se sustituye por una imagen de prueba; la copia y persistencia del
+archivo utiliza el servicio nativo existente. Quedan pendientes el selector
+real de galería/cámara y la interacción manual del sistema.
+Las teselas del mapa se sustituyen por un asset en integración. No se verificó
+la descarga por red de mapas, navegación externa ni compartir con otra app.
+La ubicación nativa agotó el plazo de 15 segundos en tres intentos, también
+enviando coordenadas sintéticas. Se observó un diálogo de Google sobre precisión
+de ubicación y se intentó habilitarla; no se demostró una solución. No se declara
+aprobado el GPS en Android ni se atribuye con certeza el fallo al código o al
+emulador. La entrada manual de dirección/coordenadas sí se comprobó.
+Evidencias: android_gps.jsonl, android_gps_retry.jsonl,
+android_gps_configured.jsonl y android_active.png (diálogo del sistema).
+Pendientes: diagnóstico GPS/dispositivo físico; galería nativa, mapas en red y
+servicios externos; otros sistemas operativos y compilación release.
+
+LIMITACIONES REALES DEL PROTOTIPO
+- Autenticación en memoria con cuentas de demostración públicas: los registros
+  nuevos y cambios de contraseña se pierden al reiniciar el proceso. No hay
+  Supabase, proveedor real de identidad ni recuperación real de contraseña.
+- Nombre y foto sí se guardan localmente. Las restricciones de rol comprobadas
+  son del cliente; no sustituyen autorización de un servidor.
+- Preferencias y fotos locales sin cifrado propio ni sincronización remota.
+  No hay respaldo recuperable ni transacciones distribuidas/multidispositivo.
+- Los créditos provienen de recolecciones validadas. Las tarifas de los
+  ecopuntos son informativas: no existe un flujo de entrega presencial validada
+  en ecopuntos que acredite saldo automáticamente.
+- Agenda y flota simuladas; la agenda inicial se genera para días futuros y el
+  administrador debe mantenerla. Sin despacho, geocodificación ni notificaciones
+  operativas reales. Canceladas se presentan en la agrupación de rechazadas/
+  canceladas; no existe un estado independiente de rechazo.
+- Catálogo, stock, canjes y entrega manual son demostrativos. Sin compra,
+  pago ni provisión de mercancía. Impactos ambientales estimados/demostrativos.
+- pub get informa 22 paquetes más recientes incompatibles con las restricciones
+  actuales. No es un fallo de resolución ni evidencia de una vulnerabilidad.
+  No se actualizaron dependencias de producción por este motivo. Solo se añadió
+  integration_test del SDK para la auditoría.
+- El APK auditado es debug, paquete com.example.ecoquest. No es una validación
+  de firma, endurecimiento o distribución de una versión de producción.
+
+INCIDENTE DE LA AUDITORÍA: DATOS DEL EMULADOR
+La primera prueba Android se ejecutó sin --no-uninstall. Flutter tiene activada
+la desinstalación al finalizar y se comprobó que retiró com.example.ecoquest.
+Si había datos privados previos del emulador, esa desinstalación los eliminó.
+No se hizo un respaldo previo y no se puede afirmar que se conservaron o
+recuperaron. Las ejecuciones posteriores usaron --no-uninstall. La reinstalación
+del APK normal no recupera esos datos. Detalle: android_incident.txt.
+
+ARCHIVOS DE IMPLEMENTACIÓN CAMBIADOS
+lib/services/prototype_session.dart
+lib/services/ecopoint_repository.dart
+lib/services/eco_points_repository.dart
+lib/services/app_services.dart (reloj opcional para integración determinista)
+lib/services/local_store.dart (documentación veraz del almacenamiento)
+pubspec.yaml y pubspec.lock (integration_test del SDK, solo desarrollo)
+
+PRUEBAS CREADAS O ACTUALIZADAS
+test/profile_repository_test.dart
+test/profile_screen_test.dart
+test/qa_regression_test.dart
+test/widget_test.dart
+integration_test/support/qa_harness.dart
+integration_test/native_location_test.dart
+integration_test/ecoquest_flow_test.dart
+integration_test/restart_persistence_test.dart
+qa_reports/ contiene los registros, inventario e informe de esta auditoría.
+
+REPRODUCCIÓN
+flutter pub get
+flutter analyze
+flutter test --machine
+En Android, preparar emulador, permisos/ubicación y usar SIEMPRE --no-uninstall:
+flutter test integration_test/native_location_test.dart -d emulator-5554 --no-uninstall --machine
+Ejecutar flujo y reinicio con el mismo QA_RUN_ID nuevo (solo letras/números/_/-):
+flutter test integration_test/ecoquest_flow_test.dart -d emulator-5554 --no-uninstall --dart-define=QA_RUN_ID=identificador_nuevo --machine
+adb -s emulator-5554 shell am force-stop com.example.ecoquest
+flutter test integration_test/restart_persistence_test.dart -d emulator-5554 --no-uninstall --dart-define=QA_RUN_ID=identificador_nuevo --machine
+Después de integración regenerar el APK normal, pues las pruebas comparten la
+ruta de salida con la aplicación: flutter build apk --debug
+Instalar usando adb install -r; no desinstalar para actualizar.
+
+RESULTADO CONSOLIDADO FINAL
+Casos distintos auditados: 153; aprobados: 152; fallidos: 1; omitidos: 0.
+  Locales: 150/150 aprobados (53 unitarios/servicios + 97 widgets).
+  Android: 2/3 aprobados: flujo completo y reinicio/persistencia.
+  Android pendiente: ubicación nativa, fallo por timeout.
+Los reintentos no se suman como casos distintos. La ubicación se ejecutó tres
+veces y falló las tres; son cinco ejecuciones Android en total (dos aprobadas,
+tres fallidas). Las ejecuciones preliminares y regresiones fallidas se conservan
+en sus registros y no se ocultan bajo el resultado de la batería final.
+La auditoría NO constituye una aprobación integral mientras el GPS permanezca
+sin verificar y las limitaciones externas descritas no se comprueben.
+
+Persistencia Android: aprobada con proceso inicial PID 19850 y nuevo PID 21026.
+Se conservaron saldo 900, histórico 1000, stock 14, solicitud completada de
+100 kg, canje único, nombre Ciudadano QA, guía editada, favorito, coordenadas
+y archivos JPEG de perfil/ecopunto. Las contraseñas/registro se restablecieron
+según la limitación documentada del prototipo.
+Evidencia: android_restart.jsonl y restart_procedure.log.
+
+APK FINAL: flutter build apk --debug aprobado (31,5 segundos).
+Entrada compilada: lib/main.dart, sin QA_RUN_ID ni ejecutor de integración.
+Ruta: E:\EcoQuest\ecoquest\build\app\outputs\flutter-apk\app-debug.apk
+Tamaño: 245792074 bytes (~234,4 MiB), compilación debug universal.
+SHA-256: 463236374BF9B6D39CE1506F16671EA17184D0DE981C8390F4337B6DA0BEF71C
+Instalación final con adb install -r -t: Success. No desinstaló la aplicación.
+Evidencias: apk_final.log, install_final.log, summary.json.
+El análisis definitivo finalizó sin observaciones: analyze_final.log.

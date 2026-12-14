@@ -1,0 +1,249 @@
+{
+  "database": "PostgreSQL 17.7 on x86_64-windows, compiled by msvc-19.44.35219, 64-bit",
+  "environment": "isolated native PostgreSQL on 127.0.0.1, new persistent cluster per run",
+  "supabaseFullStack": false,
+  "remoteProjectContacted": false,
+  "remoteMigrationsApplied": false,
+  "appliedMigrations": [
+    {
+      "file": "20261213000100_domain.sql",
+      "passed": true
+    },
+    {
+      "file": "20261213000200_integrity_and_auth.sql",
+      "passed": true
+    },
+    {
+      "file": "20261213000300_transactional_api.sql",
+      "passed": true
+    },
+    {
+      "file": "20261213000400_content_and_photos_api.sql",
+      "passed": true
+    },
+    {
+      "file": "20261213000500_rls_and_read_models.sql",
+      "passed": true
+    },
+    {
+      "file": "20261213000600_storage.sql",
+      "passed": true
+    },
+    {
+      "file": "20261213000700_reference_data.sql",
+      "passed": true
+    }
+  ],
+  "baseline": {
+    "executed": 52,
+    "passed": 50,
+    "failed": 2
+  },
+  "baselineEvidence": "baseline-1797183521262.json",
+  "final": {
+    "executed": 65,
+    "passed": 65,
+    "failed": 0
+  },
+  "finalEvidence": "final-1797184011844.json",
+  "groups": {
+    "AUTH": 5,
+    "RLS": 8,
+    "EC": 3,
+    "GUIDE": 4,
+    "COL": 9,
+    "PTS": 8,
+    "REW": 6,
+    "HIST": 1,
+    "CON": 8,
+    "STO": 7,
+    "DB": 3,
+    "MIG": 2,
+    "TIME": 1
+  },
+  "concurrency": [
+    {
+      "id": "CON01",
+      "result": "passed",
+      "evidence": {
+        "simultaneouslyBlocked": 2
+      }
+    },
+    {
+      "id": "CON02",
+      "result": "passed",
+      "evidence": {
+        "simultaneouslyBlocked": 2
+      }
+    },
+    {
+      "id": "CON03",
+      "result": "passed",
+      "evidence": {
+        "simultaneouslyBlocked": 2
+      }
+    },
+    {
+      "id": "CON04",
+      "result": "passed",
+      "evidence": {
+        "simultaneouslyBlocked": 2
+      }
+    },
+    {
+      "id": "CON05",
+      "result": "passed",
+      "evidence": {
+        "simultaneouslyBlocked": 2
+      }
+    },
+    {
+      "id": "CON06",
+      "result": "passed",
+      "evidence": {
+        "simultaneouslyBlocked": 2
+      }
+    },
+    {
+      "id": "CON07",
+      "result": "passed",
+      "evidence": {
+        "simultaneouslyBlocked": 2
+      }
+    },
+    {
+      "id": "CON08",
+      "result": "passed",
+      "evidence": {
+        "simultaneouslyBlocked": 2
+      }
+    }
+  ],
+  "pendingCount": 6,
+  "pending": [
+    {
+      "id": "INT01",
+      "status": "pending",
+      "name": "Aplicar las siete migraciones en el stack local completo de Supabase con sus esquemas, propietarios, roles y extensiones reales",
+      "reason": "Supabase CLI y Docker no disponibles"
+    },
+    {
+      "id": "INT02",
+      "status": "pending",
+      "name": "Registro, confirmación de correo, login y JWT firmados reales mediante GoTrue",
+      "reason": "Se ejecutó el trigger SQL con fixtures; no el servicio Auth"
+    },
+    {
+      "id": "INT03",
+      "status": "pending",
+      "name": "Acceso Data API/PostgREST a schema ecoquest, privilegios por columna, vistas y RPC usando JWT reales",
+      "reason": "La autorización PostgreSQL fue probada con SET LOCAL ROLE/claims, sin PostgREST"
+    },
+    {
+      "id": "INT04",
+      "status": "pending",
+      "name": "Crear tres buckets mediante Storage API y probar archivos binarios, límite de 5 MiB y MIME",
+      "reason": "La configuración y RLS se probaron sobre metadata SQL, sin Storage API ni blobs"
+    },
+    {
+      "id": "INT05",
+      "status": "pending",
+      "name": "Lifecycle y RLS por Storage API, lectura pública rechazada y URLs firmadas/expiración",
+      "reason": "No hay servidor Storage local; no se simulan URLs firmadas como resultado aprobado"
+    },
+    {
+      "id": "INT06",
+      "status": "pending",
+      "name": "Concurrencia HTTP y reintento tras perder una respuesta de PostgREST/Storage",
+      "reason": "Los bloqueos y la idempotencia SQL fueron ejecutados; el transporte HTTP sigue pendiente"
+    }
+  ],
+  "testedSupabaseBoundary": "SQL compatibility fixtures only; no GoTrue/PostgREST/Storage HTTP or real blobs",
+  "flutterSourceFilesCompared": 108,
+  "flutterSourceFilesChanged": [
+    "E:\\EcoQuest\\ecoquest\\android\\app\\src\\main\\java\\io\\flutter\\plugins\\GeneratedPluginRegistrant.java"
+  ],
+  "sourceComparison": {
+    "historicalManifestFiles": 108,
+    "exactMatches": 107,
+    "mismatches": [
+      {
+        "path": "E:\\EcoQuest\\ecoquest\\android\\app\\src\\main\\java\\io\\flutter\\plugins\\GeneratedPluginRegistrant.java",
+        "expected": "8427811D4F9D2EFE7AD881C6DCE48865BDF3E7B28621DF96ED647CE05134833B",
+        "current": "B10C3112CD368FD504634115A8E375804045EDDACC67361AACBAFBA23446CD6B",
+        "lf": "B10C3112CD368FD504634115A8E375804045EDDACC67361AACBAFBA23446CD6B",
+        "crlf": "697AD0A052AF773CD8E32BD763055062ED9DC678DA8635E1D4278835009E73C4",
+        "onlyLineEndingsOrBom": false,
+        "matchingRemovedBlocks": [
+          "    try {\n      flutterEngine.getPlugins().add(new dev.flutter.plugins.integration_test.IntegrationTestPlugin());\n    } catch (Exception e) {\n      Log.e(TAG, \"Error registering plugin integration_test, dev.flutter.plugins.integration_test.IntegrationTestPlugin\", e);\n    }\n"
+        ],
+        "modified": "2026-12-13T17:44:59.107Z"
+      }
+    ],
+    "checkedAt": "2026-12-13T17:53:31.798Z",
+    "authoredFlutterChanges": false
+  },
+  "authoredFlutterOrAndroidChanges": false,
+  "staticChecks": {
+    "passed": 16,
+    "failed": 1,
+    "details": {
+      "ordered_filenames": true,
+      "no_unresolved_placeholder": true,
+      "transaction_wrappers": true,
+      "paired_dollar_quote_tags": true,
+      "unique_table_names": true,
+      "unique_function_names_no_overloads": true,
+      "rls_enabled_before_first_commit": true,
+      "all_views_invoker": true,
+      "no_anon_public_service_role_grants": true,
+      "no_broad_grants": true,
+      "no_storage_record_mutation": true,
+      "api_functions_authorize_and_pin_path": true,
+      "admin_functions_require_admin_actor": true,
+      "all_api_function_bodies_scanned": true,
+      "api_execute_whitelist_complete": true,
+      "qualified_function_calls_resolved": true,
+      "flutter_and_android_unchanged": false
+    }
+  },
+  "finalMigrationHashes": [
+    {
+      "file": "20261213000100_domain.sql",
+      "sha256": "941a1ce4676112d3c438510d0f63cd3c3ebd54bc83ee171cd473ac8e2ff0a2f4",
+      "changed": false
+    },
+    {
+      "file": "20261213000200_integrity_and_auth.sql",
+      "sha256": "ef10b3804784a73e01aea0f0d70d03d55bc90a1f78aa2c103cdc57684ee37e44",
+      "changed": true
+    },
+    {
+      "file": "20261213000300_transactional_api.sql",
+      "sha256": "c53be5995a5c529c50f2171167a20ccf618fdacec33bc1a935758affc3d9834a",
+      "changed": false
+    },
+    {
+      "file": "20261213000400_content_and_photos_api.sql",
+      "sha256": "3038640a12c380ee2aed2aebb71023d6b33b8c89b67f7c45b4de0a51b5bfaca5",
+      "changed": true
+    },
+    {
+      "file": "20261213000500_rls_and_read_models.sql",
+      "sha256": "2f54ba324b2fe33bb9c90e346f3f3b15316fd7e79fc5b07d8b030ef7abd7ddc1",
+      "changed": false
+    },
+    {
+      "file": "20261213000600_storage.sql",
+      "sha256": "7e8f5c5bd0898021bdf60b7ee19c9c4b2352d4be8db51bee77bb725ac9f99771",
+      "changed": false
+    },
+    {
+      "file": "20261213000700_reference_data.sql",
+      "sha256": "b12c8236889c5e4951524b54131377fae094fe1fd673f19228b74b45c3da45ac",
+      "changed": false
+    }
+  ],
+  "readyForRemoteDeployment": false,
+  "readiness": "SQL tests pass; full local Supabase integration is a release gate, not yet executed"
+}

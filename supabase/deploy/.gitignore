@@ -1,0 +1,4 @@
+cloud/supabase/.temp/
+cloud/supabase/.branches/
+private/
+*.env

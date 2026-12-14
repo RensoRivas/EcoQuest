@@ -1,0 +1,4 @@
+node_modules/
+clusters/
+local-stack-*/
+integration/private/

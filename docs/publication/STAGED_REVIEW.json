@@ -1,0 +1,24 @@
+{
+  "branch": "main",
+  "origin": "https://github.com/RensoRivas/EcoQuest.git",
+  "commitsCreated": 0,
+  "pushExecuted": false,
+  "stagedFiles": 386,
+  "stagedBytes": 8450305,
+  "canonicalMigrations": 7,
+  "appAndTestFilesIdenticalToValidatedSource": 127,
+  "forbiddenFiles": [],
+  "personalUserPathsOrEmails": [],
+  "projectLicenseFile": false,
+  "heldMedia": [],
+  "originalBanner": {
+    "dimensions": [
+      272,
+      110
+    ],
+    "sha256": "9d8865671a03891afaebd03de17757f27e1d837986c88cfb8e4bbeb3ba88b8c4",
+    "restrictedPredecessorExcluded": true
+  },
+  "publicationReady": true,
+  "scope": "Precommit index review; release execution results are recorded separately in RELEASE_VERIFICATION.md"
+}

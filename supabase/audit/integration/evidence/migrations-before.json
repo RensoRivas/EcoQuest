@@ -1,0 +1,30 @@
+[
+  {
+    "name": "20261213000100_domain.sql",
+    "sha256": "941a1ce4676112d3c438510d0f63cd3c3ebd54bc83ee171cd473ac8e2ff0a2f4"
+  },
+  {
+    "name": "20261213000200_integrity_and_auth.sql",
+    "sha256": "ef10b3804784a73e01aea0f0d70d03d55bc90a1f78aa2c103cdc57684ee37e44"
+  },
+  {
+    "name": "20261213000300_transactional_api.sql",
+    "sha256": "c53be5995a5c529c50f2171167a20ccf618fdacec33bc1a935758affc3d9834a"
+  },
+  {
+    "name": "20261213000400_content_and_photos_api.sql",
+    "sha256": "3038640a12c380ee2aed2aebb71023d6b33b8c89b67f7c45b4de0a51b5bfaca5"
+  },
+  {
+    "name": "20261213000500_rls_and_read_models.sql",
+    "sha256": "2f54ba324b2fe33bb9c90e346f3f3b15316fd7e79fc5b07d8b030ef7abd7ddc1"
+  },
+  {
+    "name": "20261213000600_storage.sql",
+    "sha256": "7e8f5c5bd0898021bdf60b7ee19c9c4b2352d4be8db51bee77bb725ac9f99771"
+  },
+  {
+    "name": "20261213000700_reference_data.sql",
+    "sha256": "b12c8236889c5e4951524b54131377fae094fe1fd673f19228b74b45c3da45ac"
+  }
+]

@@ -1,0 +1,27 @@
+{
+  "generator": "Built-in image_gen",
+  "generatedFor": "EcoQuest prototype rewards",
+  "style": "Photorealistic product imagery, neutral ivory background, natural light",
+  "assets": [
+    {
+      "name": "reusable_bag",
+      "file": "assets/images/rewards/reusable_bag.jpg",
+      "prompt": "Use case: product-mockup. Asset type: square photograph for EcoQuest rewards catalog. Photorealistic premium product photography, natural soft daylight from upper left, warm ivory seamless neutral background and light pale stone tabletop, subtle realistic contact shadow, same studio aesthetic across a sustainable product collection. Center the entire product with comfortable margins for square cropping. No text, no logos, no watermarks, no people, no labels or graphics. Primary request: one reusable organic cotton tote bag, undyed natural cream canvas, two handles standing upright, visible fine woven textile texture. Slight three-quarter view. Product alone."
+    },
+    {
+      "name": "reusable_bottle",
+      "file": "assets/images/rewards/reusable_bottle.jpg",
+      "prompt": "Use case: product-mockup. Asset type: square photograph for EcoQuest rewards catalog. Photorealistic premium product photography, natural soft daylight from upper left, warm ivory seamless neutral background and light pale stone tabletop, subtle realistic contact shadow, same studio aesthetic across a sustainable product collection. Center the entire product with comfortable margins for square cropping. No text, no logos, no watermarks, no people, no labels or graphics. Primary request: one reusable 500 ml insulated stainless steel bottle, brushed silver finish with simple screw cap, elegant narrow cylindrical body. Slight three-quarter view. Product alone."
+    },
+    {
+      "name": "recycling_kit",
+      "file": "assets/images/rewards/recycling_kit.jpg",
+      "prompt": "Use case: product-mockup. Asset type: square photograph for EcoQuest rewards catalog. Photorealistic premium product photography, natural soft daylight from upper left, warm ivory seamless neutral background and light pale stone tabletop, subtle realistic contact shadow, same studio aesthetic across a sustainable product collection. Center the entire product with comfortable margins for square cropping. No text, no logos, no watermarks, no people, no labels or graphics. Primary request: a set of exactly three compact domestic recycling bins, one blue, one yellow, one forest green, with matching simple lids, neatly standing side by side in a shallow arc. Unbranded, no text. Three-quarter view. Set alone."
+    },
+    {
+      "name": "ornamental_plant",
+      "file": "assets/images/rewards/ornamental_plant.jpg",
+      "prompt": "Use case: product-mockup. Asset type: square photograph for EcoQuest rewards catalog. Photorealistic premium product photography, natural soft daylight from upper left, warm ivory seamless neutral background and light pale stone tabletop, subtle realistic contact shadow, same studio aesthetic across a sustainable product collection. Center the entire product with comfortable margins for square cropping. No text, no logos, no watermarks, no people, no labels or graphics. Primary request: one healthy Andean-style rosette succulent plant with fleshy sage green leaves, planted in a simple small unglazed terracotta pot with visible soil. Slight three-quarter view. Product alone."
+    }
+  ]
+}

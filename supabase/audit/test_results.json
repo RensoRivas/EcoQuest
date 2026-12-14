@@ -1,0 +1,429 @@
+[
+  {
+    "id": "AUTH01",
+    "name": "Auth insert trigger creates citizen and zero account, ignoring forged role/balance",
+    "result": "passed",
+    "ms": 5
+  },
+  {
+    "id": "AUTH02",
+    "name": "Whitespace signup name safely falls back instead of blocking signup",
+    "result": "passed",
+    "ms": 1
+  },
+  {
+    "id": "AUTH03",
+    "name": "Role changes are audited and cannot be sourced from metadata",
+    "result": "passed",
+    "ms": 1
+  },
+  {
+    "id": "AUTH04",
+    "name": "Migration backfills an existing Auth row with whitespace metadata safely",
+    "result": "passed",
+    "ms": 1
+  },
+  {
+    "id": "AUTH05",
+    "name": "Null, non-string and very long signup names produce valid profiles",
+    "result": "passed",
+    "ms": 7
+  },
+  {
+    "id": "RLS01",
+    "name": "Anonymous SQL role has no domain read or RPC permissions",
+    "result": "passed",
+    "ms": 55
+  },
+  {
+    "id": "RLS02",
+    "name": "Auth anonymous and suspended accounts cannot operate",
+    "result": "passed",
+    "ms": 229
+  },
+  {
+    "id": "RLS03",
+    "name": "Citizen sees only own profile and roles; administrator may read all",
+    "result": "passed",
+    "ms": 90
+  },
+  {
+    "id": "RLS04",
+    "name": "Neither citizen nor app admin may edit roles or account status",
+    "result": "passed",
+    "ms": 237
+  },
+  {
+    "id": "RLS05",
+    "name": "Profile permits own name only and rejects other-user update",
+    "result": "passed",
+    "ms": 216
+  },
+  {
+    "id": "RLS06",
+    "name": "Citizen cannot write stock, ledger, account or validated activities directly",
+    "result": "passed",
+    "ms": 225
+  },
+  {
+    "id": "RLS07",
+    "name": "Citizen cannot invoke administrative RPCs even with a forged ID",
+    "result": "passed",
+    "ms": 171
+  },
+  {
+    "id": "RLS08",
+    "name": "Revoking admin role rejects the next RPC despite the same client claim",
+    "result": "passed",
+    "ms": 61
+  },
+  {
+    "id": "EC01",
+    "name": "Ecopoint aggregate commits with at least one accepted group",
+    "result": "passed",
+    "ms": 37
+  },
+  {
+    "id": "EC02",
+    "name": "Invalid child rolls back ecopoint parent; empty materials rejected",
+    "result": "passed",
+    "ms": 69
+  },
+  {
+    "id": "EC03",
+    "name": "Ecopoint edits use revisions and admin deletion cascades favorites only",
+    "result": "passed",
+    "ms": 520
+  },
+  {
+    "id": "GUIDE01",
+    "name": "Category editing is atomic, revision checked, and visible to citizens",
+    "result": "passed",
+    "ms": 123
+  },
+  {
+    "id": "GUIDE02",
+    "name": "Education and gamification reject stale/invalid edits without partial writes",
+    "result": "passed",
+    "ms": 99
+  },
+  {
+    "id": "GUIDE03",
+    "name": "Gamification rejects numeric titles rather than coercing invalid JSON types",
+    "result": "passed",
+    "ms": 31
+  },
+  {
+    "id": "GUIDE04",
+    "name": "Valid gamification edits persist; duplicate thresholds and stale revisions roll back",
+    "result": "passed",
+    "ms": 105
+  },
+  {
+    "id": "COL01",
+    "name": "Collection registers pending with server owner and snapshots",
+    "result": "passed",
+    "ms": 54
+  },
+  {
+    "id": "COL02",
+    "name": "Duplicate address/material/date is rejected; other owner permitted",
+    "result": "passed",
+    "ms": 168
+  },
+  {
+    "id": "COL03",
+    "name": "Reservation idempotency returns same result and rejects another payload",
+    "result": "passed",
+    "ms": 116
+  },
+  {
+    "id": "COL04",
+    "name": "No reservation in past, disabled or zero-capacity slots; invalid coordinates rejected",
+    "result": "passed",
+    "ms": 385
+  },
+  {
+    "id": "COL05",
+    "name": "Availability counts other owners without returning private addresses",
+    "result": "passed",
+    "ms": 151
+  },
+  {
+    "id": "COL06",
+    "name": "Transitions, cancellation reason and capacity release are enforced",
+    "result": "passed",
+    "ms": 267
+  },
+  {
+    "id": "COL07",
+    "name": "Capacity cannot fall below reservations and slot identity is immutable",
+    "result": "passed",
+    "ms": 130
+  },
+  {
+    "id": "COL08",
+    "name": "Overlapping slots rejected while adjacent slots allowed",
+    "result": "passed",
+    "ms": 3
+  },
+  {
+    "id": "COL09",
+    "name": "Admin slot creation and update preserve previously reserved snapshots",
+    "result": "passed",
+    "ms": 154
+  },
+  {
+    "id": "PTS01",
+    "name": "Completion commits validation and one matching credit",
+    "result": "passed",
+    "ms": 134
+  },
+  {
+    "id": "PTS02",
+    "name": "Completion cannot occur before scheduled start or with invalid weight",
+    "result": "passed",
+    "ms": 626
+  },
+  {
+    "id": "PTS03",
+    "name": "Completion retry keeps one credit and rejects another weight",
+    "result": "passed",
+    "ms": 229
+  },
+  {
+    "id": "PTS04",
+    "name": "Zero tariff still records one completed validated activity",
+    "result": "passed",
+    "ms": 321
+  },
+  {
+    "id": "PTS05",
+    "name": "Tariff edits cannot alter previous credit or applied rate",
+    "result": "passed",
+    "ms": 323
+  },
+  {
+    "id": "PTS06",
+    "name": "Deferred constraints reject completion without its activity/credit",
+    "result": "passed",
+    "ms": 319
+  },
+  {
+    "id": "PTS07",
+    "name": "Append-only ledger and activities cannot be edited even by owner",
+    "result": "passed",
+    "ms": 250
+  },
+  {
+    "id": "PTS08",
+    "name": "Injected credit write error rolls back status, validation and credit",
+    "result": "passed",
+    "ms": 137
+  },
+  {
+    "id": "REW01",
+    "name": "Redemption debits balance and stock together while accumulated points remain",
+    "result": "passed",
+    "ms": 336
+  },
+  {
+    "id": "REW02",
+    "name": "Insufficient balance, exhausted/inactive reward and changed price leave no receipt",
+    "result": "passed",
+    "ms": 501
+  },
+  {
+    "id": "REW03",
+    "name": "Redemption retry returns same receipt; another payload is rejected",
+    "result": "passed",
+    "ms": 431
+  },
+  {
+    "id": "REW04",
+    "name": "Stale reward editor cannot restore stock sold after opening",
+    "result": "passed",
+    "ms": 276
+  },
+  {
+    "id": "REW05",
+    "name": "Delivery is idempotent and does not debit points again",
+    "result": "passed",
+    "ms": 580
+  },
+  {
+    "id": "REW06",
+    "name": "Injected debit failure restores reward stock, receipt and balance atomically",
+    "result": "passed",
+    "ms": 248
+  },
+  {
+    "id": "HIST01",
+    "name": "Views preserve owner isolation and include noncredited pending/cancelled history",
+    "result": "passed",
+    "ms": 321
+  },
+  {
+    "id": "CON01",
+    "name": "Concurrent last-slot reservations: exactly one wins",
+    "result": "passed",
+    "ms": 108,
+    "evidence": {
+      "simultaneouslyBlocked": 2
+    }
+  },
+  {
+    "id": "CON02",
+    "name": "Concurrent reservation replay consumes one place and returns one ID",
+    "result": "passed",
+    "ms": 105,
+    "evidence": {
+      "simultaneouslyBlocked": 2
+    }
+  },
+  {
+    "id": "CON03",
+    "name": "Concurrent duplicate validation credits exactly once",
+    "result": "passed",
+    "ms": 599,
+    "evidence": {
+      "simultaneouslyBlocked": 2
+    }
+  },
+  {
+    "id": "CON04",
+    "name": "Concurrent same-account redemptions cannot spend balance twice",
+    "result": "passed",
+    "ms": 483,
+    "evidence": {
+      "simultaneouslyBlocked": 2
+    }
+  },
+  {
+    "id": "CON05",
+    "name": "Concurrent different users cannot redeem the same last stock unit",
+    "result": "passed",
+    "ms": 309,
+    "evidence": {
+      "simultaneouslyBlocked": 2
+    }
+  },
+  {
+    "id": "CON06",
+    "name": "Concurrent redemption replay returns one receipt and one debit",
+    "result": "passed",
+    "ms": 324,
+    "evidence": {
+      "simultaneouslyBlocked": 2
+    }
+  },
+  {
+    "id": "CON07",
+    "name": "Two concurrent overlapping slot insertions cannot both commit",
+    "result": "passed",
+    "ms": 115,
+    "evidence": {
+      "simultaneouslyBlocked": 2
+    }
+  },
+  {
+    "id": "CON08",
+    "name": "Concurrent photo attachment and retirement cannot create a dangling reference",
+    "result": "passed",
+    "ms": 308,
+    "evidence": {
+      "simultaneouslyBlocked": 2
+    }
+  },
+  {
+    "id": "STO01",
+    "name": "Buckets have the exact private configuration (metadata fixture)",
+    "result": "passed",
+    "ms": 0,
+    "evidence": {
+      "scope": "SQL metadata only; Storage API size/type enforcement not tested"
+    }
+  },
+  {
+    "id": "STO02",
+    "name": "Citizen uploads only reserved own avatar; admin bucket and unreserved path denied",
+    "result": "passed",
+    "ms": 110
+  },
+  {
+    "id": "STO03",
+    "name": "Avatar and draft reads stay private while published catalog photos are readable",
+    "result": "passed",
+    "ms": 293
+  },
+  {
+    "id": "STO04",
+    "name": "Wrong/missing file metadata cannot finalize and wrong owner cannot attach avatar",
+    "result": "passed",
+    "ms": 566
+  },
+  {
+    "id": "STO05",
+    "name": "No overwrite or deletion of referenced photo; orphan retirement allows deletion",
+    "result": "passed",
+    "ms": 539
+  },
+  {
+    "id": "STO06",
+    "name": "Receipt snapshot retains photo even when catalog picture changes",
+    "result": "passed",
+    "ms": 897
+  },
+  {
+    "id": "STO07",
+    "name": "Storage preflight rejects prior broad policies and public bucket configuration",
+    "result": "passed",
+    "ms": 6
+  },
+  {
+    "id": "DB01",
+    "name": "Every domain/private table has RLS and every view uses invoker semantics",
+    "result": "passed",
+    "ms": 160
+  },
+  {
+    "id": "MIG01",
+    "name": "Reviewed legacy completed activity and receipt preserve unknown actors without duplicates",
+    "result": "passed",
+    "ms": 9
+  },
+  {
+    "id": "MIG02",
+    "name": "Stable source mapping prevents remapping the same local ID in a later batch",
+    "result": "passed",
+    "ms": 7
+  },
+  {
+    "id": "TIME01",
+    "name": "Business timezone conversion is Lima, independent of server timezone",
+    "result": "passed",
+    "ms": 1
+  },
+  {
+    "id": "DB02",
+    "name": "Final ledger, stock, source references and capacities satisfy all invariants",
+    "result": "passed",
+    "ms": 4
+  },
+  {
+    "id": "DB03",
+    "name": "Read-only post-deploy queries execute and all eight invariant queries are empty",
+    "result": "passed",
+    "ms": 38,
+    "evidence": {
+      "catalog": {
+        "tables": "34",
+        "indexes": "68",
+        "constraints": "176",
+        "policies": "39"
+      },
+      "readOnlyQueries": 13,
+      "zeroRowInvariantQueries": 8
+    }
+  }
+]

@@ -1,0 +1,221 @@
+{
+  "scope": "E:\\EcoQuest\\ecoquest",
+  "gitHistory": {
+    "available": false,
+    "ownerConfirmedFirstRepository": true,
+    "nestedGitMetadata": [],
+    "reason": "Not applicable: no existing Git history and owner confirmed this is the first repository."
+  },
+  "filesScanned": 478,
+  "archivesScanned": 1,
+  "publishCandidates": 379,
+  "secretFindings": [
+    {
+      "file": "supabase/audit/integration/private/accounts-4e91bbef.json",
+      "line": 1,
+      "kind": "session_or_other_signed_jwt",
+      "publishCandidate": false,
+      "secretValue": "[REDACTED]"
+    },
+    {
+      "file": "supabase/audit/integration/private/accounts-4e91bbef.json",
+      "line": 1,
+      "kind": "session_or_other_signed_jwt",
+      "publishCandidate": false,
+      "secretValue": "[REDACTED]"
+    },
+    {
+      "file": "supabase/audit/integration/private/accounts-4e91bbef.json",
+      "line": 1,
+      "kind": "session_or_other_signed_jwt",
+      "publishCandidate": false,
+      "secretValue": "[REDACTED]"
+    },
+    {
+      "file": "supabase/audit/integration/private/accounts-4e91bbef.json",
+      "line": null,
+      "kind": "credential_field:password",
+      "publishCandidate": false,
+      "secretValue": "[REDACTED]"
+    },
+    {
+      "file": "supabase/audit/integration/private/accounts-4e91bbef.json",
+      "line": null,
+      "kind": "credential_field:password",
+      "publishCandidate": false,
+      "secretValue": "[REDACTED]"
+    },
+    {
+      "file": "supabase/audit/integration/private/accounts-4e91bbef.json",
+      "line": null,
+      "kind": "credential_field:password",
+      "publishCandidate": false,
+      "secretValue": "[REDACTED]"
+    },
+    {
+      "file": "supabase/audit/integration/private/accounts-f03740b8.json",
+      "line": 1,
+      "kind": "session_or_other_signed_jwt",
+      "publishCandidate": false,
+      "secretValue": "[REDACTED]"
+    },
+    {
+      "file": "supabase/audit/integration/private/accounts-f03740b8.json",
+      "line": 1,
+      "kind": "session_or_other_signed_jwt",
+      "publishCandidate": false,
+      "secretValue": "[REDACTED]"
+    },
+    {
+      "file": "supabase/audit/integration/private/accounts-f03740b8.json",
+      "line": 1,
+      "kind": "session_or_other_signed_jwt",
+      "publishCandidate": false,
+      "secretValue": "[REDACTED]"
+    },
+    {
+      "file": "supabase/audit/integration/private/accounts-f03740b8.json",
+      "line": null,
+      "kind": "credential_field:password",
+      "publishCandidate": false,
+      "secretValue": "[REDACTED]"
+    },
+    {
+      "file": "supabase/audit/integration/private/accounts-f03740b8.json",
+      "line": null,
+      "kind": "credential_field:password",
+      "publishCandidate": false,
+      "secretValue": "[REDACTED]"
+    },
+    {
+      "file": "supabase/audit/integration/private/accounts-f03740b8.json",
+      "line": null,
+      "kind": "credential_field:password",
+      "publishCandidate": false,
+      "secretValue": "[REDACTED]"
+    },
+    {
+      "file": "supabase/audit/integration/private/preexisting.json",
+      "line": null,
+      "kind": "credential_field:password",
+      "publishCandidate": false,
+      "secretValue": "[REDACTED]"
+    },
+    {
+      "file": "supabase/audit/integration/private/start-2.log",
+      "line": 15,
+      "kind": "supabase_secret_key",
+      "publishCandidate": false,
+      "secretValue": "[REDACTED]"
+    },
+    {
+      "file": "supabase/audit/integration/private/start-2.log",
+      "line": 15,
+      "kind": "credential_in_database_url",
+      "publishCandidate": false,
+      "secretValue": "[REDACTED]"
+    },
+    {
+      "file": "supabase/audit/integration/private/start-2.log",
+      "line": 15,
+      "kind": "service_role_jwt",
+      "publishCandidate": false,
+      "secretValue": "[REDACTED]"
+    },
+    {
+      "file": "supabase/audit/integration/private/start-2.log",
+      "line": 15,
+      "kind": "credential_assignment:secret_key",
+      "publishCandidate": false,
+      "secretValue": "[REDACTED]"
+    },
+    {
+      "file": "supabase/audit/integration/private/start-2.log",
+      "line": 15,
+      "kind": "credential_assignment:jwt_secret",
+      "publishCandidate": false,
+      "secretValue": "[REDACTED]"
+    },
+    {
+      "file": "supabase/audit/integration/private/status.json",
+      "line": 1,
+      "kind": "supabase_secret_key",
+      "publishCandidate": false,
+      "secretValue": "[REDACTED]"
+    },
+    {
+      "file": "supabase/audit/integration/private/status.json",
+      "line": 1,
+      "kind": "credential_in_database_url",
+      "publishCandidate": false,
+      "secretValue": "[REDACTED]"
+    },
+    {
+      "file": "supabase/audit/integration/private/status.json",
+      "line": 1,
+      "kind": "service_role_jwt",
+      "publishCandidate": false,
+      "secretValue": "[REDACTED]"
+    }
+  ],
+  "publicIdentifiers": [
+    {
+      "file": ".env.example",
+      "line": 5,
+      "kind": "supabase_publishable_key",
+      "publishCandidate": true
+    },
+    {
+      "file": "lib/services/auth_config.dart",
+      "line": 6,
+      "kind": "supabase_publishable_key",
+      "publishCandidate": true
+    },
+    {
+      "file": "supabase/audit/integration/private/start-2.log",
+      "line": 15,
+      "kind": "legacy_anon_jwt",
+      "publishCandidate": false
+    },
+    {
+      "file": "supabase/audit/integration/private/start-2.log",
+      "line": 15,
+      "kind": "supabase_publishable_key",
+      "publishCandidate": false
+    },
+    {
+      "file": "supabase/audit/integration/private/status.json",
+      "line": 1,
+      "kind": "legacy_anon_jwt",
+      "publishCandidate": false
+    },
+    {
+      "file": "supabase/audit/integration/private/status.json",
+      "line": 1,
+      "kind": "supabase_publishable_key",
+      "publishCandidate": false
+    }
+  ],
+  "syntheticFixtures": [
+    {
+      "file": "supabase/audit/integration/run-http.mjs",
+      "line": 94,
+      "reason": "Deliberately wrong password in a negative local Auth test"
+    }
+  ],
+  "secretFindingsInCandidates": 0,
+  "requiredMissing": [],
+  "forbiddenCandidates": [],
+  "skipped": [
+    {
+      "file": "qa_reports/final_review/emulator_before.tar",
+      "reason": "file exceeds 32 MiB scan limit"
+    }
+  ],
+  "limitations": [
+    "Pattern-based scan is not a guarantee of absence of unknown secret formats.",
+    "Builds, caches, database clusters and dependencies are excluded from text scanning and publication.",
+    "Images/screenshots are not OCR-scanned; provenance and personal data need human review.",
+    "No remote GitHub repository or Cloud credential validity was queried."
+  ]
+}

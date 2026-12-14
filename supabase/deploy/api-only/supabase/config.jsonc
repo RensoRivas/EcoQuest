@@ -1,0 +1,6 @@
+{
+  "project_id": "ecoquest-cloud-api-only",
+  "api": {
+    "schemas": ["public", "graphql_public", "ecoquest"]
+  }
+}

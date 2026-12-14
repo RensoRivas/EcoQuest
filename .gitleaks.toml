@@ -1,0 +1,14 @@
+title = "EcoQuest staged secret scanning"
+
+[extend]
+useDefault = true
+
+[[rules]]
+id = "generic-api-key"
+
+[[rules.allowlists]]
+description = "Three reviewed SharedPreferences storage identifiers, not credentials"
+condition = "AND"
+paths = ['''^lib/services/(ecopoint_repository|eco_points_repository|collection_repository)\.dart$''']
+regexTarget = "line"
+regexes = ['''^\+?\s*static const storageKey = 'ecoquest_(ecopoints|points|collection)_v1';\s*$''']

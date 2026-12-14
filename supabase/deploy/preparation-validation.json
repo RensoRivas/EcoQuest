@@ -1,0 +1,8 @@
+{
+  "target": "Supabase Docker local only",
+  "remoteInspected": false,
+  "preflightStatements": 12,
+  "preflightSqlExecuted": true,
+  "historyRows": 7,
+  "mutationsExecuted": false
+}

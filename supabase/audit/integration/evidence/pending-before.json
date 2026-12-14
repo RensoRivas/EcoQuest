@@ -1,0 +1,38 @@
+[
+  {
+    "id": "INT01",
+    "status": "pending",
+    "name": "Aplicar las siete migraciones en el stack local completo de Supabase con sus esquemas, propietarios, roles y extensiones reales",
+    "reason": "Supabase CLI y Docker no disponibles"
+  },
+  {
+    "id": "INT02",
+    "status": "pending",
+    "name": "Registro, confirmación de correo, login y JWT firmados reales mediante GoTrue",
+    "reason": "Se ejecutó el trigger SQL con fixtures; no el servicio Auth"
+  },
+  {
+    "id": "INT03",
+    "status": "pending",
+    "name": "Acceso Data API/PostgREST a schema ecoquest, privilegios por columna, vistas y RPC usando JWT reales",
+    "reason": "La autorización PostgreSQL fue probada con SET LOCAL ROLE/claims, sin PostgREST"
+  },
+  {
+    "id": "INT04",
+    "status": "pending",
+    "name": "Crear tres buckets mediante Storage API y probar archivos binarios, límite de 5 MiB y MIME",
+    "reason": "La configuración y RLS se probaron sobre metadata SQL, sin Storage API ni blobs"
+  },
+  {
+    "id": "INT05",
+    "status": "pending",
+    "name": "Lifecycle y RLS por Storage API, lectura pública rechazada y URLs firmadas/expiración",
+    "reason": "No hay servidor Storage local; no se simulan URLs firmadas como resultado aprobado"
+  },
+  {
+    "id": "INT06",
+    "status": "pending",
+    "name": "Concurrencia HTTP y reintento tras perder una respuesta de PostgREST/Storage",
+    "reason": "Los bloqueos y la idempotencia SQL fueron ejecutados; el transporte HTTP sigue pendiente"
+  }
+]

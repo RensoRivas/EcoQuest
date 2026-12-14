@@ -1,0 +1,30 @@
+{
+  "verification": "synthetic local Git export and git clone; no GitHub publication",
+  "originalGitHistory": {
+    "present": false,
+    "ownerConfirmedFirstRepository": true
+  },
+  "dependencyResolution": "passed --enforce-lockfile",
+  "configuration": "example .env with placeholder public key; parser compiled, no real Auth flow executed",
+  "analyze": "passed",
+  "tests": {
+    "executed": 202,
+    "passed": 202,
+    "failed": 0,
+    "skipped": 0
+  },
+  "androidBuild": {
+    "status": "passed",
+    "type": "debug",
+    "bytes": 177896657,
+    "sha256": "32a46834a6cd547b87d987ac102d25baf7f9bef4e19cd07148338212681fef4d",
+    "warnings": "Dependency compiler warnings for obsolete Java 8 target/source and deprecated geolocator API; no Gradle/NDK changes"
+  },
+  "sourceAndTestFilesIdentical": 127,
+  "canonicalMigrationsUnchanged": 7,
+  "privateDataOmitted": true,
+  "readmeLocalLinksChecked": 10,
+  "remoteAuthWrites": false,
+  "usersCreated": false,
+  "published": false
+}

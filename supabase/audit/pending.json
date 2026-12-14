@@ -1,0 +1,38 @@
+[
+  {
+    "id": "INT01",
+    "status": "passed",
+    "name": "Aplicar las siete migraciones en el stack local completo de Supabase con sus esquemas, propietarios, roles y extensiones reales",
+    "evidence": "integration/evidence/http-1797187546578.json"
+  },
+  {
+    "id": "INT02",
+    "status": "passed",
+    "name": "Registro, confirmación de correo, login y JWT firmados reales mediante GoTrue",
+    "evidence": "integration/evidence/http-1797187546578.json"
+  },
+  {
+    "id": "INT03",
+    "status": "passed",
+    "name": "Acceso Data API/PostgREST a schema ecoquest, privilegios por columna, vistas y RPC usando JWT reales",
+    "evidence": "integration/evidence/http-1797187546578.json"
+  },
+  {
+    "id": "INT04",
+    "status": "passed",
+    "name": "Crear tres buckets mediante Storage API y probar archivos binarios, límite de 5 MiB y MIME",
+    "evidence": "integration/evidence/http-1797187546578.json"
+  },
+  {
+    "id": "INT05",
+    "status": "passed",
+    "name": "Lifecycle y RLS por Storage API, lectura pública rechazada y URLs firmadas/expiración",
+    "evidence": "integration/evidence/http-1797187546578.json"
+  },
+  {
+    "id": "INT06",
+    "status": "passed",
+    "name": "Concurrencia HTTP y reintento tras perder una respuesta de PostgREST/Storage",
+    "evidence": "integration/evidence/http-1797187546578.json"
+  }
+]

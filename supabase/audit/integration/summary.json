@@ -1,0 +1,23 @@
+{
+  "sql": {
+    "executed": 65,
+    "passed": 65,
+    "failed": 0
+  },
+  "http": {
+    "executed": 28,
+    "passed": 28,
+    "failed": 0
+  },
+  "total": {
+    "executed": 93,
+    "passed": 93,
+    "failed": 0,
+    "pending": 0
+  },
+  "previousPendingScopes": 6,
+  "completedScopes": 6,
+  "remoteConnected": false,
+  "flutterModified": false,
+  "migrationsModified": false
+}

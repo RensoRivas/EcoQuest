@@ -1,0 +1,434 @@
+﻿[
+    {
+        "Path":  "E:\\EcoQuest\\ecoquest\\lib\\main.dart",
+        "Hash":  "F3195D7BC1D14B6220D8BBA086EB774237CBF74676E2A79B6F895190B0A262BC"
+    },
+    {
+        "Path":  "E:\\EcoQuest\\ecoquest\\lib\\core\\validators.dart",
+        "Hash":  "0DFA6412447FEF8437344477239C45DFD81445DEF8BB803D3A0270425CA4010F"
+    },
+    {
+        "Path":  "E:\\EcoQuest\\ecoquest\\lib\\models\\.gitkeep",
+        "Hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+        "Path":  "E:\\EcoQuest\\ecoquest\\lib\\models\\app_user.dart",
+        "Hash":  "76FA38473199DB440E06CFC22DFF181D0235867B908E1BC623839D0E1D9B726E"
+    },
+    {
+        "Path":  "E:\\EcoQuest\\ecoquest\\lib\\models\\collection.dart",
+        "Hash":  "8C42F0430F1D171301EBC1E10996E8D120ECE5035FCD422707984652B0A37D44"
+    },
+    {
+        "Path":  "E:\\EcoQuest\\ecoquest\\lib\\models\\ecopoint.dart",
+        "Hash":  "F89EBFA8D979E479530C8F9B52786602E2008430E53D0F45998050E191464921"
+    },
+    {
+        "Path":  "E:\\EcoQuest\\ecoquest\\lib\\models\\eco_points.dart",
+        "Hash":  "B66C8B2E33CE7DEE1953E3E2D0808533219347F485B6343BF08C0B6D1491FADA"
+    },
+    {
+        "Path":  "E:\\EcoQuest\\ecoquest\\lib\\models\\home_data.dart",
+        "Hash":  "5B3159150382642588E09D78F4CED8296A2C561C1FD35C0E7A6055F320D1C783"
+    },
+    {
+        "Path":  "E:\\EcoQuest\\ecoquest\\lib\\models\\recycling_guide.dart",
+        "Hash":  "E947C97131304A0EFD7EF085FD3A51E7B22B4FE9EDA97946075A23665FF0087C"
+    },
+    {
+        "Path":  "E:\\EcoQuest\\ecoquest\\lib\\models\\reward.dart",
+        "Hash":  "EC29E710950479AA973CC8ECEA21B7129D617FD258320EB1D9EB2CCD68B1B310"
+    },
+    {
+        "Path":  "E:\\EcoQuest\\ecoquest\\lib\\models\\user_profile.dart",
+        "Hash":  "9D573A6C220F9E2B5CCCC88D55AFC6F3428A38737CA6C865F91E2D49D20A8EED"
+    },
+    {
+        "Path":  "E:\\EcoQuest\\ecoquest\\lib\\routes\\app_routes.dart",
+        "Hash":  "208B1B5C54676C8064FB07460C3C7FC2E786B4A23B71419209F005C72577AD69"
+    },
+    {
+        "Path":  "E:\\EcoQuest\\ecoquest\\lib\\screens\\collection_availability_screen.dart",
+        "Hash":  "B6C786A2441D0BB3AB7FD0797961C458DA26C8951DB3175C49AFD32335A129BD"
+    },
+    {
+        "Path":  "E:\\EcoQuest\\ecoquest\\lib\\screens\\collection_detail_screen.dart",
+        "Hash":  "844D063124CF7E382F7BFB4D57F28857A7068AC551CB4421AFA616B4D9AB65AF"
+    },
+    {
+        "Path":  "E:\\EcoQuest\\ecoquest\\lib\\screens\\collection_requests_screen.dart",
+        "Hash":  "A5A26B6CECB2EE8867127A3B6C91300BDBDE88D3A2D1572DCBECAEBCF8374DE3"
+    },
+    {
+        "Path":  "E:\\EcoQuest\\ecoquest\\lib\\screens\\collection_schedule_screen.dart",
+        "Hash":  "30EA1B95DE5C93FDF7CA7ACF1FDF28202361346B68F3F0D55B194A82D096BC86"
+    },
+    {
+        "Path":  "E:\\EcoQuest\\ecoquest\\lib\\screens\\collection_screen.dart",
+        "Hash":  "999E8DE3845282AAA3E2FC2E5C69CEC9141CE4C195A4B326A906DE3F793FFF22"
+    },
+    {
+        "Path":  "E:\\EcoQuest\\ecoquest\\lib\\screens\\ecopoints_screen.dart",
+        "Hash":  "B3514EFE0E771F808612A37FD0A1BE8DB785F7372FBC01E57501EB4DD0E3E8D3"
+    },
+    {
+        "Path":  "E:\\EcoQuest\\ecoquest\\lib\\screens\\ecopoint_detail_screen.dart",
+        "Hash":  "B010FAA3AF60E2FC266482D3336E792668D6D0203DBDAC3D5265D67AAF550CE5"
+    },
+    {
+        "Path":  "E:\\EcoQuest\\ecoquest\\lib\\screens\\ecopoint_form_screen.dart",
+        "Hash":  "7C0215223EA33569A234E9F2A141F7EDEA2DFED1FF9C84ACCEF190299F086773"
+    },
+    {
+        "Path":  "E:\\EcoQuest\\ecoquest\\lib\\screens\\eco_points_history_screen.dart",
+        "Hash":  "A2B2D0C0F0E0F9C65048F631AE3E1411EF2CFE7EC29E756C0E5D9D5FB66704CC"
+    },
+    {
+        "Path":  "E:\\EcoQuest\\ecoquest\\lib\\screens\\eco_points_screen.dart",
+        "Hash":  "9B38258177AADAE2425F63D71B6E4608BA2ECF6D9B6C3864BCEC26276F15BAAA"
+    },
+    {
+        "Path":  "E:\\EcoQuest\\ecoquest\\lib\\screens\\home_screen.dart",
+        "Hash":  "1B451198EC05AA9F8BDCD9069FE89022B53000F48D98BD6753487CEDA234FAC5"
+    },
+    {
+        "Path":  "E:\\EcoQuest\\ecoquest\\lib\\screens\\login_screen.dart",
+        "Hash":  "6CD23BBE364D7268A9306B34C2AE1B680AEF98DE8BB09A753A2486D2E608CD91"
+    },
+    {
+        "Path":  "E:\\EcoQuest\\ecoquest\\lib\\screens\\module_placeholder_screen.dart",
+        "Hash":  "7363B20DC8B4E1CFD0F9788EC3857227C1C34C14C112D74793A5E1BB2E6411DC"
+    },
+    {
+        "Path":  "E:\\EcoQuest\\ecoquest\\lib\\screens\\profile_screen.dart",
+        "Hash":  "2BB104FF13CCF0B504F33F36A66B11DDA76F5693C82B715175871988F57C3052"
+    },
+    {
+        "Path":  "E:\\EcoQuest\\ecoquest\\lib\\screens\\recycling_guide_screen.dart",
+        "Hash":  "7CE0DF7AB57686D36C9AF5A742415CCBF3B485A317E40AFB8A8607FCEDDD3BDD"
+    },
+    {
+        "Path":  "E:\\EcoQuest\\ecoquest\\lib\\screens\\register_screen.dart",
+        "Hash":  "486E439DCECBE72F01C01392F241D49139CD2EFB30D05D7BA2FBB95FC692E9EA"
+    },
+    {
+        "Path":  "E:\\EcoQuest\\ecoquest\\lib\\screens\\rewards_catalog_screen.dart",
+        "Hash":  "FA3C37E0BD179AE06B39D0408351ACB57239BEF5F9FCB4BA13DD34B46E7F945F"
+    },
+    {
+        "Path":  "E:\\EcoQuest\\ecoquest\\lib\\screens\\rewards_destination_screen.dart",
+        "Hash":  "B97065E0BAA3ED9E7009949279517007E2769EFFD5C59E113697955D4D8D2549"
+    },
+    {
+        "Path":  "E:\\EcoQuest\\ecoquest\\lib\\services\\.gitkeep",
+        "Hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+        "Path":  "E:\\EcoQuest\\ecoquest\\lib\\services\\app_services.dart",
+        "Hash":  "E6A48FB171AF9D866CCD65638ABC022B386E5061DA1568683E44E7DDB1DCEF43"
+    },
+    {
+        "Path":  "E:\\EcoQuest\\ecoquest\\lib\\services\\collection_demo_data.dart",
+        "Hash":  "400469BF10B0AA8C4219437D971B736388575EDA32510CBF380E35E520F95534"
+    },
+    {
+        "Path":  "E:\\EcoQuest\\ecoquest\\lib\\services\\collection_repository.dart",
+        "Hash":  "4B287E532D27E4139167B91607635E1DB2B6CD2C80C2408C91C4BF327FAB31C3"
+    },
+    {
+        "Path":  "E:\\EcoQuest\\ecoquest\\lib\\services\\ecopoint_demo_data.dart",
+        "Hash":  "E8294C4A681EB8AF9A8643DBCCB29E3BB745524D3E36A5197672D15B1CDF4CD4"
+    },
+    {
+        "Path":  "E:\\EcoQuest\\ecoquest\\lib\\services\\ecopoint_photo_service.dart",
+        "Hash":  "EF932504288004B07F49EDA43710AA7DD89575C50B62169F48416CBA82B97F2E"
+    },
+    {
+        "Path":  "E:\\EcoQuest\\ecoquest\\lib\\services\\ecopoint_repository.dart",
+        "Hash":  "70E798CD0B5DEEF9D5E3CA2B6B5E6F5BBEA4FD2ECA30930AFE65B4F0EC7D346E"
+    },
+    {
+        "Path":  "E:\\EcoQuest\\ecoquest\\lib\\services\\ecopoint_share_service.dart",
+        "Hash":  "1673CD055400C55890A6E33BE313A8F05AEF3F5C8E52160D83D42AB5D682179F"
+    },
+    {
+        "Path":  "E:\\EcoQuest\\ecoquest\\lib\\services\\eco_points_repository.dart",
+        "Hash":  "AFA76DD8FBB4FF5A101556F8B9BA0767E8BD9841C2DE52F7FC888365B5AD9416"
+    },
+    {
+        "Path":  "E:\\EcoQuest\\ecoquest\\lib\\services\\home_demo_data.dart",
+        "Hash":  "F1D77EBE3135713E131713359ADC745567F9B9B38634241B0B880175E17FDF0B"
+    },
+    {
+        "Path":  "E:\\EcoQuest\\ecoquest\\lib\\services\\local_store.dart",
+        "Hash":  "380A0209A9F3481B612C8418152658B26AE93F1E4DED52155DBDADBFDE45EDC6"
+    },
+    {
+        "Path":  "E:\\EcoQuest\\ecoquest\\lib\\services\\location_service.dart",
+        "Hash":  "C0DA1165BD261D1E167A336006CDD7FE34A4D7446AD83259704B427CA4159EDB"
+    },
+    {
+        "Path":  "E:\\EcoQuest\\ecoquest\\lib\\services\\profile_repository.dart",
+        "Hash":  "232B604D6434058F016C953730E0C50213E8FC9EC6ECAF3902C0D19BD8738931"
+    },
+    {
+        "Path":  "E:\\EcoQuest\\ecoquest\\lib\\services\\prototype_session.dart",
+        "Hash":  "DDF221B96B18D991AB9E0225B5D9142072162B5394123308E52754D3E28F2BC6"
+    },
+    {
+        "Path":  "E:\\EcoQuest\\ecoquest\\lib\\services\\recycling_guide_data.dart",
+        "Hash":  "B757E3095946756C9D374AD69E9D0EDD462800D07F698FCCFAF6140666851E2A"
+    },
+    {
+        "Path":  "E:\\EcoQuest\\ecoquest\\lib\\services\\recycling_guide_repository.dart",
+        "Hash":  "4F2126BFE6485BA6A4853983E8971C3F4D02874F00790D1FB1AF2A2B28E21608"
+    },
+    {
+        "Path":  "E:\\EcoQuest\\ecoquest\\lib\\services\\rewards_demo_data.dart",
+        "Hash":  "C5C2C9E4E72FD2CE16F6D4235D1335B646872476AF90CFDA1D76B7418A8343BE"
+    },
+    {
+        "Path":  "E:\\EcoQuest\\ecoquest\\lib\\theme\\app_colors.dart",
+        "Hash":  "83C8765A5992532A8AB9F06E9E820A6541766D4570D4163168FD4C364298B371"
+    },
+    {
+        "Path":  "E:\\EcoQuest\\ecoquest\\lib\\theme\\app_theme.dart",
+        "Hash":  "6538558139DAA580247A8F837509DBE2E48B98CB31A6464D4B7400FCBF4249D3"
+    },
+    {
+        "Path":  "E:\\EcoQuest\\ecoquest\\lib\\widgets\\brand_header.dart",
+        "Hash":  "6FD1634D49560BCDA62A5CA690221EE27AB70C0432523D9A5DF701302D52E91F"
+    },
+    {
+        "Path":  "E:\\EcoQuest\\ecoquest\\lib\\widgets\\collection_calendar.dart",
+        "Hash":  "4D34D18C76B1AC3891A30920C5D3299ED9AFF186CA524CA5AF8177F764CAE1E4"
+    },
+    {
+        "Path":  "E:\\EcoQuest\\ecoquest\\lib\\widgets\\collection_components.dart",
+        "Hash":  "27CB5D919E23B396BEF0D807520B22133922F4DAC220550D44E9CE74D59CCF92"
+    },
+    {
+        "Path":  "E:\\EcoQuest\\ecoquest\\lib\\widgets\\collection_truck_illustration.dart",
+        "Hash":  "9BC2F3FA376FEC3E12224DFBF245E1B7D3BC993085FF2499C4C480B2CE0F03E9"
+    },
+    {
+        "Path":  "E:\\EcoQuest\\ecoquest\\lib\\widgets\\daily_tip_card.dart",
+        "Hash":  "0F6A7650C568A338C0C57F1B52D6389C71B1379FA333CFA7D09F19173F1A932A"
+    },
+    {
+        "Path":  "E:\\EcoQuest\\ecoquest\\lib\\widgets\\ecopoints_map.dart",
+        "Hash":  "473151F8545933AB5E66CACC6C5F692629946849A2F3B46A62268A44F3DC2AB2"
+    },
+    {
+        "Path":  "E:\\EcoQuest\\ecoquest\\lib\\widgets\\ecopoint_card.dart",
+        "Hash":  "9491C5EB0672FD14A21D231A0279B522AD973EDF13984210B4DFCA781B4A20AD"
+    },
+    {
+        "Path":  "E:\\EcoQuest\\ecoquest\\lib\\widgets\\ecopoint_detail_sections.dart",
+        "Hash":  "5C6802E9568EE6DD7C833E7A295F5EA34A930759D6CDB3DC2AC1A4985AD04817"
+    },
+    {
+        "Path":  "E:\\EcoQuest\\ecoquest\\lib\\widgets\\ecopoint_photo.dart",
+        "Hash":  "B0EE9A024BE375D396766BF4CCDEC20BE88542F239D64FC6603A9D79B56ECE40"
+    },
+    {
+        "Path":  "E:\\EcoQuest\\ecoquest\\lib\\widgets\\ecopoint_section_editor.dart",
+        "Hash":  "8E52ECC464458C972888A1E1005FE50BBCC1F21BA66D0E19BFE2A4246CD144A7"
+    },
+    {
+        "Path":  "E:\\EcoQuest\\ecoquest\\lib\\widgets\\ecoquest_navigation_bar.dart",
+        "Hash":  "1E3DAE64A67E3DAED98EDB89233547AC9566D1E1A4E47061AE770BFE9222F538"
+    },
+    {
+        "Path":  "E:\\EcoQuest\\ecoquest\\lib\\widgets\\eco_points_activity_card.dart",
+        "Hash":  "750514A2AA896965CB9F70D1AAAE15A59E186BE301B9486FBDCFB398E44B8593"
+    },
+    {
+        "Path":  "E:\\EcoQuest\\ecoquest\\lib\\widgets\\eco_points_card.dart",
+        "Hash":  "F688AF45C84F8DB35BE808EBFDDA64737A47CAEE893D7C931E64873255496627"
+    },
+    {
+        "Path":  "E:\\EcoQuest\\ecoquest\\lib\\widgets\\eco_points_settings_editor.dart",
+        "Hash":  "33999ABD3523DAB056E3CA25A5424E248DD47025C6889988CF38C4DD6B25ED12"
+    },
+    {
+        "Path":  "E:\\EcoQuest\\ecoquest\\lib\\widgets\\environmental_impact_card.dart",
+        "Hash":  "F9F737D56308F91C38ED931BCE3CC39B8E9B5B5EC32411FDAF58607E18F2A24B"
+    },
+    {
+        "Path":  "E:\\EcoQuest\\ecoquest\\lib\\widgets\\history_activity_card.dart",
+        "Hash":  "0BD72F1B86C3F37293ED35721C9C168FD267525AC0FE45C5DEA54E31558E841A"
+    },
+    {
+        "Path":  "E:\\EcoQuest\\ecoquest\\lib\\widgets\\home_card.dart",
+        "Hash":  "A498DFF64D76638C9272F6697CFC3DEDADC0FF9C8555393860332DE5A7C97CBF"
+    },
+    {
+        "Path":  "E:\\EcoQuest\\ecoquest\\lib\\widgets\\home_header.dart",
+        "Hash":  "ED4A075A2523B71838CA351825DD28BED5567547DD56E38D17090ECFFD148E6A"
+    },
+    {
+        "Path":  "E:\\EcoQuest\\ecoquest\\lib\\widgets\\home_shortcuts.dart",
+        "Hash":  "E1D7F548FA2BCC06567CE836EBF5E32156A675F34B89A7E0A2850632FC9699F6"
+    },
+    {
+        "Path":  "E:\\EcoQuest\\ecoquest\\lib\\widgets\\login_banner.dart",
+        "Hash":  "77F3B60DF8242BFF6598A1DCAAEC90D5E28843FC3D26B11CD8875F77B685C961"
+    },
+    {
+        "Path":  "E:\\EcoQuest\\ecoquest\\lib\\widgets\\login_field.dart",
+        "Hash":  "C966CF0FDD7357BE80038EECB62FA2978A5BB01836D6CAB8F18183433FE29763"
+    },
+    {
+        "Path":  "E:\\EcoQuest\\ecoquest\\lib\\widgets\\password_requirements.dart",
+        "Hash":  "2F07D7073B63CF17EA82F985B07D6B550AC8799680BAF8B137523F32E7A088F1"
+    },
+    {
+        "Path":  "E:\\EcoQuest\\ecoquest\\lib\\widgets\\profile_avatar.dart",
+        "Hash":  "265BC764F743A67AC19950B4A5319C9A0720AB8F8CF55BAFF80F6EA1C91B3B76"
+    },
+    {
+        "Path":  "E:\\EcoQuest\\ecoquest\\lib\\widgets\\profile_editor.dart",
+        "Hash":  "C87D3D72246A788557E81775B5A2FE390AE4A4299C3B03E44B470B99BB2416A0"
+    },
+    {
+        "Path":  "E:\\EcoQuest\\ecoquest\\lib\\widgets\\profile_password_dialog.dart",
+        "Hash":  "4284797D61A3D35404294AB5E6BD7BC9EBEBBC13665B2A974B8A7B8380B228E4"
+    },
+    {
+        "Path":  "E:\\EcoQuest\\ecoquest\\lib\\widgets\\recycling_bins_illustration.dart",
+        "Hash":  "55E9DD3E053C9A269AC50A4EB387AD2C861B055AA76662C31BFC084030CCD2B9"
+    },
+    {
+        "Path":  "E:\\EcoQuest\\ecoquest\\lib\\widgets\\recycling_category_card.dart",
+        "Hash":  "C61CE9B3FD8FD9B28D209EC42228F15B51822F67A7B6096CE3114EB0BDB38183"
+    },
+    {
+        "Path":  "E:\\EcoQuest\\ecoquest\\lib\\widgets\\recycling_guide_editor.dart",
+        "Hash":  "0320E22F0AEF6128DC8AD4E5E1A048DA9FC7B2C74CAE8D2C4127F58945B07E51"
+    },
+    {
+        "Path":  "E:\\EcoQuest\\ecoquest\\lib\\widgets\\rewards_balance_card.dart",
+        "Hash":  "E00A5EA15FD302E06ECF707F8387445F7C7B13989AB25815B3394B08ABC38ED7"
+    },
+    {
+        "Path":  "E:\\EcoQuest\\ecoquest\\lib\\widgets\\rewards_page_shell.dart",
+        "Hash":  "F7F8425BF8BD7EBC31387D828B0184AC5294AAE803ABB1C9819FB58BE84245A6"
+    },
+    {
+        "Path":  "E:\\EcoQuest\\ecoquest\\lib\\widgets\\reward_editor.dart",
+        "Hash":  "5640FAD108F724D83682AC52B702131B41EEEC2AC16627F275F108556DDA6CC5"
+    },
+    {
+        "Path":  "E:\\EcoQuest\\ecoquest\\lib\\widgets\\reward_photo.dart",
+        "Hash":  "51E6EC12ED6C6AE0CF9E9B78AF763868680FC3D5FD76244CB4C34D5C37E5C9B4"
+    },
+    {
+        "Path":  "E:\\EcoQuest\\ecoquest\\lib\\widgets\\reward_redemption_dialog.dart",
+        "Hash":  "7665F0C6905B0641F75036BF682428B0E323F362FEFE71222182CF655C91098A"
+    },
+    {
+        "Path":  "E:\\EcoQuest\\ecoquest\\pubspec.yaml",
+        "Hash":  "B7CB99DC925079914AAF3B3D3E07C979BD46B2BE60B2DB4B4DC97CFE5E9FF233"
+    },
+    {
+        "Path":  "E:\\EcoQuest\\ecoquest\\pubspec.lock",
+        "Hash":  "9DB20D1A3F40D769F77A9C9024F701159D3E14C02CEE12DB446FCED1291AEC95"
+    },
+    {
+        "Path":  "E:\\EcoQuest\\ecoquest\\android\\app\\src\\debug\\AndroidManifest.xml",
+        "Hash":  "B01A4541A8144C15BC617BAB7EB267C99FA1476368FBBDA5A12CDBF4E316A34C"
+    },
+    {
+        "Path":  "E:\\EcoQuest\\ecoquest\\android\\app\\src\\main\\AndroidManifest.xml",
+        "Hash":  "3FDC433D511BB0EB459750979F249072C4B5F4A20FCDA96DCE4F64122A6CEAD5"
+    },
+    {
+        "Path":  "E:\\EcoQuest\\ecoquest\\android\\app\\src\\main\\java\\io\\flutter\\plugins\\GeneratedPluginRegistrant.java",
+        "Hash":  "8427811D4F9D2EFE7AD881C6DCE48865BDF3E7B28621DF96ED647CE05134833B"
+    },
+    {
+        "Path":  "E:\\EcoQuest\\ecoquest\\android\\app\\src\\main\\kotlin\\com\\example\\ecoquest\\MainActivity.kt",
+        "Hash":  "EF2F6D3EC638BB4DA268828EB5314FA9E7A02D74F8F515D186612793BC76B5BF"
+    },
+    {
+        "Path":  "E:\\EcoQuest\\ecoquest\\android\\app\\src\\main\\res\\drawable\\launch_background.xml",
+        "Hash":  "2DF60E2CFBEE873CE2858088CF003E6B93498F2F568476DA437610467EA1A9D7"
+    },
+    {
+        "Path":  "E:\\EcoQuest\\ecoquest\\android\\app\\src\\main\\res\\drawable-v21\\launch_background.xml",
+        "Hash":  "DCA312EC77DE83E43EF70A825C299B51451247286C29167D62F19165750B8793"
+    },
+    {
+        "Path":  "E:\\EcoQuest\\ecoquest\\android\\app\\src\\main\\res\\mipmap-hdpi\\ic_launcher.png",
+        "Hash":  "6A7C8F0D703E3682108F9662F813302236240D3F8F638BB391E32BFB96055FEF"
+    },
+    {
+        "Path":  "E:\\EcoQuest\\ecoquest\\android\\app\\src\\main\\res\\mipmap-mdpi\\ic_launcher.png",
+        "Hash":  "C7C0C0189145E4E32A401C61C9BDC615754B0264E7AFAE24E834BB81049EAF81"
+    },
+    {
+        "Path":  "E:\\EcoQuest\\ecoquest\\android\\app\\src\\main\\res\\mipmap-xhdpi\\ic_launcher.png",
+        "Hash":  "E14AA40904929BF313FDED22CF7E7FFCBF1D1AAC4263B5EF1BE8BFCE650397AA"
+    },
+    {
+        "Path":  "E:\\EcoQuest\\ecoquest\\android\\app\\src\\main\\res\\mipmap-xxhdpi\\ic_launcher.png",
+        "Hash":  "4D470BF22D5C17D84EDC5F82516D1BA8A1C09559CD761CEFB792F86D9F52B540"
+    },
+    {
+        "Path":  "E:\\EcoQuest\\ecoquest\\android\\app\\src\\main\\res\\mipmap-xxxhdpi\\ic_launcher.png",
+        "Hash":  "3C34E1F298D0C9EA3455D46DB6B7759C8211A49E9EC6E44B635FC5C87DFB4180"
+    },
+    {
+        "Path":  "E:\\EcoQuest\\ecoquest\\android\\app\\src\\main\\res\\values\\styles.xml",
+        "Hash":  "CCA15A99B59380A548BF6A890F7CA5380EE509B1F9BBB2F5F9EC3589FA25C2F7"
+    },
+    {
+        "Path":  "E:\\EcoQuest\\ecoquest\\android\\app\\src\\main\\res\\values-night\\styles.xml",
+        "Hash":  "EA763597DC1A84C8034251CAEE98D7753E0FBF57340FFC94677427DE4B537516"
+    },
+    {
+        "Path":  "E:\\EcoQuest\\ecoquest\\android\\app\\src\\profile\\AndroidManifest.xml",
+        "Hash":  "B01A4541A8144C15BC617BAB7EB267C99FA1476368FBBDA5A12CDBF4E316A34C"
+    },
+    {
+        "Path":  "E:\\EcoQuest\\ecoquest\\android\\.gitignore",
+        "Hash":  "C9AF75DBC2C8AA867476A09426C80B178C4AEED8B9393AE48503EEDFA3273D71"
+    },
+    {
+        "Path":  "E:\\EcoQuest\\ecoquest\\android\\build.gradle.kts",
+        "Hash":  "218F400E3FFF31C9C986A2535DFB974560E1B4D33CC27B7C1FEE96A2B7E44454"
+    },
+    {
+        "Path":  "E:\\EcoQuest\\ecoquest\\android\\ecoquest_android.iml",
+        "Hash":  "C8E0091EDECA4E766E9DCF948E59C86A0427381FB5E31768AE396EEDDE5F1DFC"
+    },
+    {
+        "Path":  "E:\\EcoQuest\\ecoquest\\android\\gradle.properties",
+        "Hash":  "0FB6BAE0B2A1AE646D1E3D3B3E839948791A5315A89CE291B3C2D2F85F69FCB0"
+    },
+    {
+        "Path":  "E:\\EcoQuest\\ecoquest\\android\\gradlew",
+        "Hash":  "EC56C02543666D92D9AC5AE7FCC48F88CE4DE0DEB8B7F9B39928CA46F68C1B2B"
+    },
+    {
+        "Path":  "E:\\EcoQuest\\ecoquest\\android\\gradlew.bat",
+        "Hash":  "C13C6E91B9A517783976DE213D46398C661EA9E17651376D7301E839EAEDCC62"
+    },
+    {
+        "Path":  "E:\\EcoQuest\\ecoquest\\android\\local.properties",
+        "Hash":  "B7C69CA58D8B68786222AF2329B0BCAF129D0983DCC10B2CED2105306BA65345"
+    },
+    {
+        "Path":  "E:\\EcoQuest\\ecoquest\\android\\settings.gradle.kts",
+        "Hash":  "BC330988028DBA005238FE908C25BC37C6D9B3577EB2D26859EC2BC45EAAF8EA"
+    },
+    {
+        "Path":  "E:\\EcoQuest\\ecoquest\\android\\app\\build.gradle.kts",
+        "Hash":  "37E27188AEA992B0DFB46026291859F57910FE62879F60183C7B7FE829837C03"
+    },
+    {
+        "Path":  "E:\\EcoQuest\\ecoquest\\android\\gradle\\wrapper\\gradle-wrapper.properties",
+        "Hash":  "5D14F39DF41F95407E301A9CEAD60945018841B166C5F88195DA3FA338E8C90E"
+    }
+]

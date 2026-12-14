@@ -1,0 +1,117 @@
+{
+    "educationTitle":  "Pequeñas acciones, grandes cambios",
+    "educationDescription":  "Aprende a separar tus residuos y dales una nueva vida. Juntos construimos un Cusco más limpio y sostenible.",
+    "categories":  [
+                       {
+                           "material":  "plastic",
+                           "name":  "Plástico",
+                           "summary":  "Botellas y envases plásticos",
+                           "description":  "Los plásticos pueden transformarse en nuevos productos. Separa los envases limpios y secos según su tipo para facilitar su reciclaje.",
+                           "accepted":  [
+                                            {
+                                                "name":  "Botellas de bebidas",
+                                                "description":  "Botellas de agua, gaseosas y otras bebidas, vacías y sin restos de líquido.",
+                                                "classification":  "PET 1"
+                                            },
+                                            {
+                                                "name":  "Envases de limpieza",
+                                                "description":  "Envases de detergente, champú y productos de higiene doméstica, vacíos y enjuagados.",
+                                                "classification":  "PEAD 2"
+                                            }
+                                        ],
+                           "warnings":  [
+                                            "No incluyas envases de pesticidas, medicamentos ni residuos sanitarios.",
+                                            "Las bolsas, envolturas y tecnopor requieren recepción específica."
+                                        ]
+                       },
+                       {
+                           "material":  "paper",
+                           "name":  "Papel",
+                           "summary":  "Hojas, periódicos y cuadernos",
+                           "description":  "El papel limpio y seco puede convertirse en nuevas fibras. Sepáralo de la humedad y de los restos de comida para recuperarlo.",
+                           "accepted":  [
+                                            {
+                                                "name":  "Hojas y cuadernos",
+                                                "description":  "Hojas de oficina y cuadernos sin espirales ni cubiertas plásticas.",
+                                                "classification":  ""
+                                            },
+                                            {
+                                                "name":  "Periódicos y sobres",
+                                                "description":  "Papel de periódico y sobres sin ventanas plásticas.",
+                                                "classification":  ""
+                                            }
+                                        ],
+                           "warnings":  [
+                                            "No incluyas papel higiénico, servilletas usadas ni papel con grasa.",
+                                            "Separa recibos térmicos y papel plastificado."
+                                        ]
+                       },
+                       {
+                           "material":  "cardboard",
+                           "name":  "Cartón",
+                           "summary":  "Cajas y embalajes limpios",
+                           "description":  "Las cajas de cartón pueden volver a ser materia prima cuando están secas y sin restos de alimentos. Desármalas para aprovechar mejor el espacio.",
+                           "accepted":  [
+                                            {
+                                                "name":  "Cajas de embalaje",
+                                                "description":  "Cartón corrugado limpio, aplanado y sin cintas plásticas.",
+                                                "classification":  ""
+                                            },
+                                            {
+                                                "name":  "Cajas y tubos de cartón",
+                                                "description":  "Cajas de cereales y tubos sin recubrimientos ni residuos.",
+                                                "classification":  ""
+                                            }
+                                        ],
+                           "warnings":  [
+                                            "Separa las partes manchadas con grasa o comida.",
+                                            "Los envases multicapa de bebidas requieren recepción específica."
+                                        ]
+                       },
+                       {
+                           "material":  "glass",
+                           "name":  "Vidrio",
+                           "summary":  "Botellas y frascos de vidrio",
+                           "description":  "Las botellas y frascos de vidrio pueden recuperarse como materia prima. Entrégalos vacíos, sin tapas y separados de otros objetos.",
+                           "accepted":  [
+                                            {
+                                                "name":  "Botellas de vidrio",
+                                                "description":  "Botellas de bebidas vacías, enjuagadas y sin corchos.",
+                                                "classification":  ""
+                                            },
+                                            {
+                                                "name":  "Frascos de conservas",
+                                                "description":  "Frascos de mermeladas y alimentos, sin restos de comida ni tapas.",
+                                                "classification":  ""
+                                            }
+                                        ],
+                           "warnings":  [
+                                            "No mezcles cerámica, espejos, ventanas ni vidrio resistente al calor.",
+                                            "Los focos y fluorescentes necesitan una gestión especial.",
+                                            "Consulta antes de llevar vidrio roto y evita manipular bordes cortantes."
+                                        ]
+                       },
+                       {
+                           "material":  "metal",
+                           "name":  "Metal",
+                           "summary":  "Latas de aluminio y acero",
+                           "description":  "El aluminio y el acero de los envases pueden recuperarse. Separa las latas limpias y secas para facilitar su aprovechamiento.",
+                           "accepted":  [
+                                            {
+                                                "name":  "Latas de aluminio",
+                                                "description":  "Latas de bebidas vacías y enjuagadas.",
+                                                "classification":  "Aluminio"
+                                            },
+                                            {
+                                                "name":  "Latas de conservas",
+                                                "description":  "Envases de acero sin restos de alimentos. Evita tocar bordes afilados.",
+                                                "classification":  "Acero"
+                                            }
+                                        ],
+                           "warnings":  [
+                                            "No incluyas pilas, baterías ni envases con sustancias peligrosas.",
+                                            "Los aerosoles y recipientes presurizados requieren recepción específica; no los perfores."
+                                        ]
+                       }
+                   ]
+}

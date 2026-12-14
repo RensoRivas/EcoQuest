@@ -1,0 +1,9 @@
+{
+  "status": "proposal_only_not_applied",
+  "creation_method": "Supabase Storage API or Dashboard, after review and before migration 006",
+  "buckets": [
+    {"id": "ecoquest-avatars", "public": false, "fileSizeLimit": 5242880, "allowedMimeTypes": ["image/jpeg", "image/png", "image/webp"]},
+    {"id": "ecoquest-ecopoints", "public": false, "fileSizeLimit": 5242880, "allowedMimeTypes": ["image/jpeg", "image/png", "image/webp"]},
+    {"id": "ecoquest-rewards", "public": false, "fileSizeLimit": 5242880, "allowedMimeTypes": ["image/jpeg", "image/png", "image/webp"]}
+  ]
+}

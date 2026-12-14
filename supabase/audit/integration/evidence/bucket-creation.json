@@ -1,0 +1,20 @@
+[
+  {
+    "id": "ecoquest-avatars",
+    "status": 200,
+    "private": true,
+    "sizeLimit": 5242880
+  },
+  {
+    "id": "ecoquest-ecopoints",
+    "status": 200,
+    "private": true,
+    "sizeLimit": 5242880
+  },
+  {
+    "id": "ecoquest-rewards",
+    "status": 200,
+    "private": true,
+    "sizeLimit": 5242880
+  }
+]

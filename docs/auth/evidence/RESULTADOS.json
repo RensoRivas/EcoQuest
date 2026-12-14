@@ -1,0 +1,80 @@
+{
+  "project": "E:\\EcoQuest\\ecoquest",
+  "projectRef": "stbdmqbhjwwzixivehdn",
+  "analyze": "passed",
+  "tests": {
+    "executed": 202,
+    "passed": 202,
+    "failed": 0,
+    "skipped": 0
+  },
+  "testsByFile": {
+    "auth_sdk_adapter_test.dart": 12,
+    "collection_repository_test.dart": 8,
+    "ecopoint_repository_test.dart": 10,
+    "auth_widgets_test.dart": 5,
+    "ecopoint_detail_test.dart": 10,
+    "ecopoints_screen_test.dart": 9,
+    "eco_points_repository_test.dart": 7,
+    "ecopoint_inline_edit_test.dart": 14,
+    "collection_screen_test.dart": 9,
+    "eco_points_screen_test.dart": 7,
+    "home_screen_test.dart": 8,
+    "location_service_test.dart": 10,
+    "profile_repository_test.dart": 6,
+    "qa_regression_test.dart": 3,
+    "recycling_guide_repository_test.dart": 4,
+    "rewards_repository_test.dart": 8,
+    "rewards_screen_test.dart": 10,
+    "supabase_auth_test.dart": 29,
+    "validators_test.dart": 3,
+    "register_screen_test.dart": 7,
+    "profile_screen_test.dart": 9,
+    "recycling_guide_test.dart": 6,
+    "widget_test.dart": 8
+  },
+  "apk": {
+    "path": "E:\\EcoQuest\\ecoquest\\build\\app\\outputs\\flutter-apk\\app-debug.apk",
+    "bytes": 247642676,
+    "sha256": "1815e1c30d4f97907289a5a8b6c15ff259127633f7d2275f9d57f60171053091",
+    "type": "debug",
+    "build": "passed"
+  },
+  "manifestCallbackVerified": true,
+  "unchangedMigrations": 7,
+  "appGradleUnchanged": true,
+  "changedExistingSourceFiles": [
+    "lib\\core\\validators.dart",
+    "lib\\main.dart",
+    "lib\\routes\\app_routes.dart",
+    "lib\\screens\\login_screen.dart",
+    "lib\\screens\\profile_screen.dart",
+    "lib\\screens\\register_screen.dart",
+    "lib\\services\\app_services.dart",
+    "lib\\services\\prototype_session.dart",
+    "lib\\widgets\\password_requirements.dart",
+    "lib\\widgets\\profile_password_dialog.dart",
+    "android\\app\\src\\main\\AndroidManifest.xml",
+    "android\\app\\src\\main\\java\\io\\flutter\\plugins\\GeneratedPluginRegistrant.java",
+    "pubspec.yaml",
+    "pubspec.lock"
+  ],
+  "cloudCheck": {
+    "projectRef": "stbdmqbhjwwzixivehdn",
+    "method": "GET",
+    "writes": false,
+    "usersCreated": false,
+    "authSettingsStatus": 200
+  },
+  "remoteAuthWritesExecuted": false,
+  "realUsersCreated": false,
+  "remoteRolesAssigned": false,
+  "pendingRealScenarios": [
+    "Login, logout and role-specific access using approved real accounts.",
+    "Real signup and email confirmation, only after authorization to create accounts.",
+    "Existing invitation opened on Android with the newly installed app.",
+    "Real password recovery and invalid/expired email links on Android.",
+    "Real password change with current password and SMTP reauthentication nonce.",
+    "Native encrypted persistence, token refresh and offline/restart behavior on Android."
+  ]
+}

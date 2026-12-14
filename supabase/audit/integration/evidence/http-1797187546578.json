@@ -1,0 +1,274 @@
+{
+  "attempt": "f03740b8",
+  "runId": "64f6e86160",
+  "executed": 28,
+  "passed": 28,
+  "failed": 0,
+  "results": [
+    {
+      "id": "INT01.1",
+      "name": "Seven migrations recorded on real Supabase PostgreSQL",
+      "result": "passed",
+      "ms": 5,
+      "evidence": {
+        "database": "PostgreSQL 17.12 on x86_64-pc-linux-gnu, compiled by gcc (GCC) 15.2.0, 64-bit",
+        "migrations": 7,
+        "domainTables": 31,
+        "privateTables": 3
+      }
+    },
+    {
+      "id": "INT02.admin",
+      "name": "Real signup, email confirmation, password login: admin",
+      "result": "passed",
+      "ms": 269,
+      "evidence": {
+        "roleBeforePromotion": "citizen",
+        "emailConfirmed": true,
+        "jwtAcceptedByRest": true
+      }
+    },
+    {
+      "id": "INT02.a",
+      "name": "Real signup, email confirmation, password login: a",
+      "result": "passed",
+      "ms": 215,
+      "evidence": {
+        "roleBeforePromotion": "citizen",
+        "emailConfirmed": true,
+        "jwtAcceptedByRest": true
+      }
+    },
+    {
+      "id": "INT02.b",
+      "name": "Real signup, email confirmation, password login: b",
+      "result": "passed",
+      "ms": 206,
+      "evidence": {
+        "roleBeforePromotion": "citizen",
+        "emailConfirmed": true,
+        "jwtAcceptedByRest": true
+      }
+    },
+    {
+      "id": "INT02.password",
+      "name": "Wrong password rejected and refresh creates a usable session",
+      "result": "passed",
+      "ms": 82,
+      "evidence": {
+        "wrongPasswordRejected": "[REDACTED]",
+        "refreshedJwtAccepted": true
+      }
+    },
+    {
+      "id": "INT03.roles",
+      "name": "Real JWTs enforce citizen/admin row and column permissions",
+      "result": "passed",
+      "ms": 30,
+      "evidence": {
+        "roleEditDenied": true,
+        "creditInjectionDenied": true,
+        "stockEditDenied": true,
+        "adminRpcDenied": true
+      }
+    },
+    {
+      "id": "INT03.jwt",
+      "name": "Missing and tampered JWTs cannot read domain data",
+      "result": "passed",
+      "ms": 20
+    },
+    {
+      "id": "INT03.private",
+      "name": "Internal schema is not exposed by PostgREST",
+      "result": "passed",
+      "ms": 3
+    },
+    {
+      "id": "INT03.guide",
+      "name": "Admin guide updates are readable by citizens but citizen edits are forbidden",
+      "result": "passed",
+      "ms": 22
+    },
+    {
+      "id": "INT03.request",
+      "name": "Collection RPC creates pending, snapshots owner and supports replay",
+      "result": "passed",
+      "ms": 35
+    },
+    {
+      "id": "INT03.points",
+      "name": "Admin validates historical transit request through HTTP; citizens cannot duplicate credits",
+      "result": "passed",
+      "ms": 85,
+      "evidence": {
+        "credit": 1000,
+        "duplicates": 0,
+        "note": "Past schedule seeded by local SQL to avoid waiting a real day; validation uses real admin HTTP/JWT"
+      }
+    },
+    {
+      "id": "INT04.upload",
+      "name": "Real JPEG uploads, finalizes and downloads with identical bytes",
+      "result": "passed",
+      "ms": 64,
+      "evidence": {
+        "bytes": 245478,
+        "sha256": "042675d0608a79bf636c0a59d8b8ff252351d4eb9a22e171de07b76a8e8368c8"
+      }
+    },
+    {
+      "id": "INT04.limits",
+      "name": "Storage API rejects oversized binary and disallowed MIME",
+      "result": "passed",
+      "ms": 35,
+      "evidence": {
+        "oversizedStatus": 400,
+        "disallowedMimeStatus": 400
+      }
+    },
+    {
+      "id": "INT05.isolation",
+      "name": "Private avatar cannot be read, signed, listed or overwritten by another citizen",
+      "result": "passed",
+      "ms": 135
+    },
+    {
+      "id": "INT05.sign",
+      "name": "Private public URL fails; signed URL downloads then expires",
+      "result": "passed",
+      "ms": 2071,
+      "evidence": {
+        "signedDownload": true,
+        "expiredStatus": 400
+      }
+    },
+    {
+      "id": "INT05.lifecycle",
+      "name": "Referenced photo survives delete; retired orphan can be removed through Storage API",
+      "result": "passed",
+      "ms": 82
+    },
+    {
+      "id": "INT05.catalog",
+      "name": "Citizen cannot upload catalog; admin publishes reward photo for citizen readers",
+      "result": "passed",
+      "ms": 71
+    },
+    {
+      "id": "INT05.ecopoint",
+      "name": "Real ecopoint photo stays private until referenced and is readable after publication",
+      "result": "passed",
+      "ms": 121,
+      "evidence": {
+        "bucket": "ecoquest-ecopoints",
+        "bytes": 245478,
+        "published": true
+      }
+    },
+    {
+      "id": "INT06.capacity",
+      "name": "Two simultaneous HTTP requests cannot reserve the last place twice",
+      "result": "passed",
+      "ms": 87,
+      "evidence": {
+        "concurrentBlocked": 2,
+        "statuses": [
+          200,
+          400
+        ]
+      }
+    },
+    {
+      "id": "INT06.requestReplay",
+      "name": "Concurrent identical reservation retries consume a single place",
+      "result": "passed",
+      "ms": 84,
+      "evidence": {
+        "concurrentBlocked": 2,
+        "requests": 1
+      }
+    },
+    {
+      "id": "INT06.credit",
+      "name": "Concurrent admin validations produce one activity and one credit by HTTP",
+      "result": "passed",
+      "ms": 108,
+      "evidence": {
+        "concurrentBlocked": 2,
+        "credits": 1
+      }
+    },
+    {
+      "id": "INT06.stock",
+      "name": "Two users cannot redeem the same last stock unit by HTTP",
+      "result": "passed",
+      "ms": 115,
+      "evidence": {
+        "concurrentBlocked": 2,
+        "statuses": [
+          200,
+          400
+        ]
+      }
+    },
+    {
+      "id": "INT06.replay",
+      "name": "Two concurrent identical HTTP redemptions produce one receipt and debit",
+      "result": "passed",
+      "ms": 117,
+      "evidence": {
+        "concurrentBlocked": 2,
+        "receipts": 1,
+        "debits": 1
+      }
+    },
+    {
+      "id": "INT06.balance",
+      "name": "Concurrent different purchases cannot overdraw one user account",
+      "result": "passed",
+      "ms": 382,
+      "evidence": {
+        "concurrentBlocked": 2,
+        "statuses": [
+          200,
+          400
+        ]
+      }
+    },
+    {
+      "id": "INT06.lost",
+      "name": "Lost HTTP response after commit can be retried without a second debit",
+      "result": "passed",
+      "ms": 117,
+      "evidence": {
+        "upstreamCommitted": true,
+        "responseDropped": true,
+        "receiptsAfterRetry": 1,
+        "debitsAfterRetry": 1
+      }
+    },
+    {
+      "id": "INT03.revocation",
+      "name": "Revoked admin loses RPC permission even while its signed JWT remains valid",
+      "result": "passed",
+      "ms": 8
+    },
+    {
+      "id": "INT02.logout",
+      "name": "Real logout revokes the refresh token",
+      "result": "passed",
+      "ms": 11,
+      "evidence": {
+        "refreshRevoked": true,
+        "note": "Already-issued access JWT lifetime is not claimed to be instantly revoked"
+      }
+    },
+    {
+      "id": "INT03.final",
+      "name": "Live schema catalog and final balance/stock invariants remain valid",
+      "result": "passed",
+      "ms": 40
+    }
+  ]
+}

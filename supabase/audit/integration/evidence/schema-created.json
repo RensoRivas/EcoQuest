@@ -1,0 +1,49 @@
+{
+  "tables": [
+    {
+      "schemaname": "ecoquest_private",
+      "count": 3
+    },
+    {
+      "schemaname": "ecoquest",
+      "count": 31
+    }
+  ],
+  "history": [
+    {
+      "version": "20261213000100",
+      "name": "domain"
+    },
+    {
+      "version": "20261213000200",
+      "name": "integrity_and_auth"
+    },
+    {
+      "version": "20261213000300",
+      "name": "transactional_api"
+    },
+    {
+      "version": "20261213000400",
+      "name": "content_and_photos_api"
+    },
+    {
+      "version": "20261213000500",
+      "name": "rls_and_read_models"
+    },
+    {
+      "version": "20261213000600",
+      "name": "storage"
+    },
+    {
+      "version": "20261213000700",
+      "name": "reference_data"
+    }
+  ],
+  "version": "PostgreSQL 17.12 on x86_64-pc-linux-gnu, compiled by gcc (GCC) 15.2.0, 64-bit",
+  "exposedSchemas": [
+    "public",
+    "graphql_public",
+    "ecoquest"
+  ],
+  "internalSchemaExposed": false
+}

@@ -1,0 +1,902 @@
+﻿[
+    {
+        "suite":  "E:/EcoQuest/ecoquest/test/collection_repository_test.dart",
+        "name":  "Registro pendiente, persistencia, aislamiento y orden de historial",
+        "result":  "success",
+        "skipped":  false
+    },
+    {
+        "suite":  "E:/EcoQuest/ecoquest/test/collection_repository_test.dart",
+        "name":  "Doble registro concurrente no duplica la solicitud",
+        "result":  "success",
+        "skipped":  false
+    },
+    {
+        "suite":  "E:/EcoQuest/ecoquest/test/collection_repository_test.dart",
+        "name":  "Reservas serializadas respetan cupos y cancelación libera la plaza",
+        "result":  "success",
+        "skipped":  false
+    },
+    {
+        "suite":  "E:/EcoQuest/ecoquest/test/collection_repository_test.dart",
+        "name":  "Permisos del ciudadano, vista previa y sesión revocada",
+        "result":  "success",
+        "skipped":  false
+    },
+    {
+        "suite":  "E:/EcoQuest/ecoquest/test/collection_repository_test.dart",
+        "name":  "Completar requiere peso, fecha y estado válidos y asigna puntos una vez",
+        "result":  "success",
+        "skipped":  false
+    },
+    {
+        "suite":  "E:/EcoQuest/ecoquest/test/collection_repository_test.dart",
+        "name":  "Horarios pasados, agotados, deshabilitados y superpuestos se rechazan",
+        "result":  "success",
+        "skipped":  false
+    },
+    {
+        "suite":  "E:/EcoQuest/ecoquest/test/collection_repository_test.dart",
+        "name":  "Fallos de escritura conservan cupos y permiten reintento sin duplicar",
+        "result":  "success",
+        "skipped":  false
+    },
+    {
+        "suite":  "E:/EcoQuest/ecoquest/test/collection_repository_test.dart",
+        "name":  "Datos locales dañados no se sobrescriben",
+        "result":  "success",
+        "skipped":  false
+    },
+    {
+        "suite":  "E:/EcoQuest/ecoquest/test/ecopoint_detail_test.dart",
+        "name":  "El detalle carga por id, muestra secciones y no ofrece administración al ciudadano",
+        "result":  "success",
+        "skipped":  false
+    },
+    {
+        "suite":  "E:/EcoQuest/ecoquest/test/ecopoint_inline_edit_test.dart",
+        "name":  "Ciudadano conserva la vista sin controles y no puede abrir un editor directamente",
+        "result":  "success",
+        "skipped":  false
+    },
+    {
+        "suite":  "E:/EcoQuest/ecoquest/test/ecopoints_screen_test.dart",
+        "name":  "Un error de teselas ofrece reintento y conserva los datos locales",
+        "result":  "success",
+        "skipped":  false
+    },
+    {
+        "suite":  "E:/EcoQuest/ecoquest/test/ecopoint_inline_edit_test.dart",
+        "name":  "Ver como ciudadano oculta controles sin alterar la identidad ni el rol",
+        "result":  "success",
+        "skipped":  false
+    },
+    {
+        "suite":  "E:/EcoQuest/ecoquest/test/ecopoint_detail_test.dart",
+        "name":  "Favorito persiste por usuario y se refleja al volver a Ecopuntos",
+        "result":  "success",
+        "skipped":  false
+    },
+    {
+        "suite":  "E:/EcoQuest/ecoquest/test/collection_screen_test.dart",
+        "name":  "Acceso desde Inicio y barra inferior mantiene navegación",
+        "result":  "success",
+        "skipped":  false
+    },
+    {
+        "suite":  "E:/EcoQuest/ecoquest/test/ecopoint_detail_test.dart",
+        "name":  "El botón de mapa regresa, centra y selecciona el mismo ecopunto",
+        "result":  "success",
+        "skipped":  false
+    },
+    {
+        "suite":  "E:/EcoQuest/ecoquest/test/ecopoint_detail_test.dart",
+        "name":  "Compartir usa los datos del repositorio y declara los ejemplos simulados",
+        "result":  "success",
+        "skipped":  false
+    },
+    {
+        "suite":  "E:/EcoQuest/ecoquest/test/ecopoint_detail_test.dart",
+        "name":  "El detalle refleja cambios y eliminación desde el repositorio compartido",
+        "result":  "success",
+        "skipped":  false
+    },
+    {
+        "suite":  "E:/EcoQuest/ecoquest/test/ecopoints_screen_test.dart",
+        "name":  "El ciudadano consulta, busca y filtra sin controles administrativos",
+        "result":  "success",
+        "skipped":  false
+    },
+    {
+        "suite":  "E:/EcoQuest/ecoquest/test/ecopoint_detail_test.dart",
+        "name":  "Registros antiguos no reciben horarios ni tarifas inventados",
+        "result":  "success",
+        "skipped":  false
+    },
+    {
+        "suite":  "E:/EcoQuest/ecoquest/test/ecopoint_detail_test.dart",
+        "name":  "Una ubicación disponible permite calcular distancia sin tiempo de caminata",
+        "result":  "success",
+        "skipped":  false
+    },
+    {
+        "suite":  "E:/EcoQuest/ecoquest/test/ecopoint_inline_edit_test.dart",
+        "name":  "Información general guarda nombre dirección y estado y Cancelar no escribe",
+        "result":  "success",
+        "skipped":  false
+    },
+    {
+        "suite":  "E:/EcoQuest/ecoquest/test/ecopoint_detail_test.dart",
+        "name":  "Identificador inexistente muestra estado vacío y regreso",
+        "result":  "success",
+        "skipped":  false
+    },
+    {
+        "suite":  "E:/EcoQuest/ecoquest/test/ecopoint_inline_edit_test.dart",
+        "name":  "Descripción y horarios se guardan por sección y mantienen los otros campos",
+        "result":  "success",
+        "skipped":  false
+    },
+    {
+        "suite":  "E:/EcoQuest/ecoquest/test/collection_screen_test.dart",
+        "name":  "Valida campos, conserva formulario al programar y registra pendiente",
+        "result":  "success",
+        "skipped":  false
+    },
+    {
+        "suite":  "E:/EcoQuest/ecoquest/test/ecopoint_inline_edit_test.dart",
+        "name":  "Materiales permite agregar eliminar y modificar EcoPuntos por kilogramo",
+        "result":  "success",
+        "skipped":  false
+    },
+    {
+        "suite":  "E:/EcoQuest/ecoquest/test/ecopoints_screen_test.dart",
+        "name":  "Favoritos y filtro de estado funcionan",
+        "result":  "success",
+        "skipped":  false
+    },
+    {
+        "suite":  "E:/EcoQuest/ecoquest/test/ecopoint_inline_edit_test.dart",
+        "name":  "Recomendaciones se agregan editan y eliminan",
+        "result":  "success",
+        "skipped":  false
+    },
+    {
+        "suite":  "E:/EcoQuest/ecoquest/test/collection_screen_test.dart",
+        "name":  "Ubicación usa el servicio existente y permite volver a dirección manual",
+        "result":  "success",
+        "skipped":  false
+    },
+    {
+        "suite":  "E:/EcoQuest/ecoquest/test/ecopoint_inline_edit_test.dart",
+        "name":  "El mapa del editor actualiza coordenadas al guardar",
+        "result":  "success",
+        "skipped":  false
+    },
+    {
+        "suite":  "E:/EcoQuest/ecoquest/test/collection_screen_test.dart",
+        "name":  "Calendario deshabilita agotados y la confirmación sin horario",
+        "result":  "success",
+        "skipped":  false
+    },
+    {
+        "suite":  "E:/EcoQuest/ecoquest/test/ecopoint_inline_edit_test.dart",
+        "name":  "Cámara y galería previsualizan sin guardar hasta confirmar y permiten eliminar",
+        "result":  "success",
+        "skipped":  false
+    },
+    {
+        "suite":  "E:/EcoQuest/ecoquest/test/eco_points_repository_test.dart",
+        "name":  "Saldo inicial cero; pendientes y canceladas no acreditan puntos",
+        "result":  "success",
+        "skipped":  false
+    },
+    {
+        "suite":  "E:/EcoQuest/ecoquest/test/eco_points_repository_test.dart",
+        "name":  "Validación notifica saldo y proyecta un único movimiento persistente",
+        "result":  "success",
+        "skipped":  false
+    },
+    {
+        "suite":  "E:/EcoQuest/ecoquest/test/eco_points_repository_test.dart",
+        "name":  "Tarifas existentes configurables no alteran puntos históricos ni datos antiguos",
+        "result":  "success",
+        "skipped":  false
+    },
+    {
+        "suite":  "E:/EcoQuest/ecoquest/test/eco_points_repository_test.dart",
+        "name":  "Histórico y saldo disponible difieren ante movimientos de salida",
+        "result":  "success",
+        "skipped":  false
+    },
+    {
+        "suite":  "E:/EcoQuest/ecoquest/test/eco_points_repository_test.dart",
+        "name":  "Permisos y aislamiento en configuración e historial de ciudadanos",
+        "result":  "success",
+        "skipped":  false
+    },
+    {
+        "suite":  "E:/EcoQuest/ecoquest/test/ecopoint_detail_test.dart",
+        "name":  "Admin edita fotografía, días, tarifas y recomendaciones sin perder el registro",
+        "result":  "success",
+        "skipped":  false
+    },
+    {
+        "suite":  "E:/EcoQuest/ecoquest/test/eco_points_repository_test.dart",
+        "name":  "Edición persistente de niveles e información se combina sin perder cambios",
+        "result":  "success",
+        "skipped":  false
+    },
+    {
+        "suite":  "E:/EcoQuest/ecoquest/test/eco_points_repository_test.dart",
+        "name":  "Fallo de escritura conserva configuración y datos dañados no se reemplazan",
+        "result":  "success",
+        "skipped":  false
+    },
+    {
+        "suite":  "E:/EcoQuest/ecoquest/test/ecopoint_inline_edit_test.dart",
+        "name":  "Error o cancelación de cámara conserva la foto y admite reintento",
+        "result":  "success",
+        "skipped":  false
+    },
+    {
+        "suite":  "E:/EcoQuest/ecoquest/test/ecopoint_detail_test.dart",
+        "name":  "Fotografía inexistente usa marcador y pantalla pequeña no desborda",
+        "result":  "success",
+        "skipped":  false
+    },
+    {
+        "suite":  "E:/EcoQuest/ecoquest/test/collection_screen_test.dart",
+        "name":  "Administrador gestiona estados y cancelación; vista ciudadana no altera rol",
+        "result":  "success",
+        "skipped":  false
+    },
+    {
+        "suite":  "E:/EcoQuest/ecoquest/test/ecopoint_inline_edit_test.dart",
+        "name":  "Perder el rol con un editor abierto deshabilita el guardado",
+        "result":  "success",
+        "skipped":  false
+    },
+    {
+        "suite":  "E:/EcoQuest/ecoquest/test/ecopoint_inline_edit_test.dart",
+        "name":  "Un fallo de almacenamiento no cierra el editor ni cambia los datos",
+        "result":  "success",
+        "skipped":  false
+    },
+    {
+        "suite":  "E:/EcoQuest/ecoquest/test/ecopoint_inline_edit_test.dart",
+        "name":  "Editor y vista previa se adaptan a pantalla pequeña con teclado y texto ampliado",
+        "result":  "success",
+        "skipped":  false
+    },
+    {
+        "suite":  "E:/EcoQuest/ecoquest/test/ecopoint_inline_edit_test.dart",
+        "name":  "Los cambios simultáneos por sección se combinan y persisten para el ciudadano",
+        "result":  "success",
+        "skipped":  false
+    },
+    {
+        "suite":  "E:/EcoQuest/ecoquest/test/ecopoint_inline_edit_test.dart",
+        "name":  "La fotografía se copia a documentos y persiste al recargar tras eliminar el archivo temporal",
+        "result":  "success",
+        "skipped":  false
+    },
+    {
+        "suite":  "E:/EcoQuest/ecoquest/test/ecopoints_screen_test.dart",
+        "name":  "Admin registra, edita y elimina con confirmación",
+        "result":  "success",
+        "skipped":  false
+    },
+    {
+        "suite":  "E:/EcoQuest/ecoquest/test/ecopoints_screen_test.dart",
+        "name":  "El formulario administrativo bloquea al ciudadano incluso por acceso directo",
+        "result":  "success",
+        "skipped":  false
+    },
+    {
+        "suite":  "E:/EcoQuest/ecoquest/test/collection_screen_test.dart",
+        "name":  "Configuración de cupos persiste y pérdida de rol bloquea el editor",
+        "result":  "success",
+        "skipped":  false
+    },
+    {
+        "suite":  "E:/EcoQuest/ecoquest/test/collection_screen_test.dart",
+        "name":  "Pantallas adaptables con texto ampliado en Size(320.0, 568.0)",
+        "result":  "success",
+        "skipped":  false
+    },
+    {
+        "suite":  "E:/EcoQuest/ecoquest/test/ecopoints_screen_test.dart",
+        "name":  "Pulsar el mapa y elegir ubicación actualiza las coordenadas del formulario",
+        "result":  "success",
+        "skipped":  false
+    },
+    {
+        "suite":  "E:/EcoQuest/ecoquest/test/ecopoints_screen_test.dart",
+        "name":  "Solo muestra distancias después de obtener la ubicación",
+        "result":  "success",
+        "skipped":  false
+    },
+    {
+        "suite":  "E:/EcoQuest/ecoquest/test/collection_screen_test.dart",
+        "name":  "Pantallas adaptables con texto ampliado en Size(412.0, 915.0)",
+        "result":  "success",
+        "skipped":  false
+    },
+    {
+        "suite":  "E:/EcoQuest/ecoquest/test/ecopoints_screen_test.dart",
+        "name":  "Permiso rechazado muestra explicación y permite seguir usando el mapa",
+        "result":  "success",
+        "skipped":  false
+    },
+    {
+        "suite":  "E:/EcoQuest/ecoquest/test/collection_screen_test.dart",
+        "name":  "Pantallas adaptables con texto ampliado en Size(1024.0, 768.0)",
+        "result":  "success",
+        "skipped":  false
+    },
+    {
+        "suite":  "E:/EcoQuest/ecoquest/test/ecopoints_screen_test.dart",
+        "name":  "Vista móvil pequeña con teclado y texto ampliado sin desbordamientos",
+        "result":  "success",
+        "skipped":  false
+    },
+    {
+        "suite":  "E:/EcoQuest/ecoquest/test/location_service_test.dart",
+        "name":  "No obtiene ubicación sin permiso",
+        "result":  "success",
+        "skipped":  false
+    },
+    {
+        "suite":  "E:/EcoQuest/ecoquest/test/location_service_test.dart",
+        "name":  "Permiso permanente denegado permite sugerir Ajustes",
+        "result":  "success",
+        "skipped":  false
+    },
+    {
+        "suite":  "E:/EcoQuest/ecoquest/test/location_service_test.dart",
+        "name":  "Servicios desactivados se explican sin pedir permiso",
+        "result":  "success",
+        "skipped":  false
+    },
+    {
+        "suite":  "E:/EcoQuest/ecoquest/test/location_service_test.dart",
+        "name":  "Permiso concedido devuelve coordenadas sin persistirlas",
+        "result":  "success",
+        "skipped":  false
+    },
+    {
+        "suite":  "E:/EcoQuest/ecoquest/test/home_screen_test.dart",
+        "name":  "El detalle conserva la barra inferior y el botón Atrás vuelve al mapa",
+        "result":  "success",
+        "skipped":  false
+    },
+    {
+        "suite":  "E:/EcoQuest/ecoquest/test/home_screen_test.dart",
+        "name":  "Inicio presenta datos demostrativos y progreso de EcoPuntos",
+        "result":  "success",
+        "skipped":  false
+    },
+    {
+        "suite":  "E:/EcoQuest/ecoquest/test/ecopoint_repository_test.dart",
+        "name":  "Las cuentas simuladas tienen roles distintos y rechazan claves erróneas",
+        "result":  "success",
+        "skipped":  false
+    },
+    {
+        "suite":  "E:/EcoQuest/ecoquest/test/ecopoint_repository_test.dart",
+        "name":  "Los nuevos registros son ciudadanos y solo existen en memoria",
+        "result":  "success",
+        "skipped":  false
+    },
+    {
+        "suite":  "E:/EcoQuest/ecoquest/test/ecopoint_repository_test.dart",
+        "name":  "Registro, edición y eliminación persisten entre repositorios",
+        "result":  "success",
+        "skipped":  false
+    },
+    {
+        "suite":  "E:/EcoQuest/ecoquest/test/ecopoint_repository_test.dart",
+        "name":  "Ciudadano y sesión vacía no pueden escribir en el repositorio",
+        "result":  "success",
+        "skipped":  false
+    },
+    {
+        "suite":  "E:/EcoQuest/ecoquest/test/ecopoint_repository_test.dart",
+        "name":  "Un ciudadano ve los puntos registrados por el administrador del dispositivo",
+        "result":  "success",
+        "skipped":  false
+    },
+    {
+        "suite":  "E:/EcoQuest/ecoquest/test/ecopoint_repository_test.dart",
+        "name":  "Búsqueda por nombre o dirección, materiales combinados y estado",
+        "result":  "success",
+        "skipped":  false
+    },
+    {
+        "suite":  "E:/EcoQuest/ecoquest/test/ecopoint_repository_test.dart",
+        "name":  "No reemplaza datos corruptos por ejemplos ni guarda contraseñas",
+        "result":  "success",
+        "skipped":  false
+    },
+    {
+        "suite":  "E:/EcoQuest/ecoquest/test/ecopoint_repository_test.dart",
+        "name":  "Valida coordenadas y materiales también fuera de la interfaz",
+        "result":  "success",
+        "skipped":  false
+    },
+    {
+        "suite":  "E:/EcoQuest/ecoquest/test/ecopoint_repository_test.dart",
+        "name":  "Escrituras simultáneas conservan ambos cambios",
+        "result":  "success",
+        "skipped":  false
+    },
+    {
+        "suite":  "E:/EcoQuest/ecoquest/test/eco_points_screen_test.dart",
+        "name":  "Saldo real cero, contenido compacto y destinos preparados sin canjes",
+        "result":  "success",
+        "skipped":  false
+    },
+    {
+        "suite":  "E:/EcoQuest/ecoquest/test/ecopoint_repository_test.dart",
+        "name":  "Favoritos persistentes separados por usuario",
+        "result":  "success",
+        "skipped":  false
+    },
+    {
+        "suite":  "E:/EcoQuest/ecoquest/test/home_screen_test.dart",
+        "name":  "Las cinco opciones mantienen la barra y resaltan el destino",
+        "result":  "success",
+        "skipped":  false
+    },
+    {
+        "suite":  "E:/EcoQuest/ecoquest/test/home_screen_test.dart",
+        "name":  "Los cuatro accesos abren los módulos correspondientes",
+        "result":  "success",
+        "skipped":  false
+    },
+    {
+        "suite":  "E:/EcoQuest/ecoquest/test/eco_points_screen_test.dart",
+        "name":  "Saldo sincronizado con Inicio, actividades verificadas e historial único",
+        "result":  "success",
+        "skipped":  false
+    },
+    {
+        "suite":  "E:/EcoQuest/ecoquest/test/home_screen_test.dart",
+        "name":  "La tarjeta de puntos y el perfil del encabezado abren destinos",
+        "result":  "success",
+        "skipped":  false
+    },
+    {
+        "suite":  "E:/EcoQuest/ecoquest/test/home_screen_test.dart",
+        "name":  "Útil alterna el corazón y conserva el estado al cambiar de pestaña",
+        "result":  "success",
+        "skipped":  false
+    },
+    {
+        "suite":  "E:/EcoQuest/ecoquest/test/home_screen_test.dart",
+        "name":  "Inicio adaptable con texto ampliado en 320 px y barra fija",
+        "result":  "success",
+        "skipped":  false
+    },
+    {
+        "suite":  "E:/EcoQuest/ecoquest/test/home_screen_test.dart",
+        "name":  "Inicio adaptable con texto ampliado en 412 px y barra fija",
+        "result":  "success",
+        "skipped":  false
+    },
+    {
+        "suite":  "E:/EcoQuest/ecoquest/test/eco_points_screen_test.dart",
+        "name":  "Administrador edita información y tarifas existentes; previsualización conserva rol",
+        "result":  "success",
+        "skipped":  false
+    },
+    {
+        "suite":  "E:/EcoQuest/ecoquest/test/profile_repository_test.dart",
+        "name":  "Nombre y fotografía sobreviven una nueva sesión sin cambiar identidad ni rol",
+        "result":  "success",
+        "skipped":  false
+    },
+    {
+        "suite":  "E:/EcoQuest/ecoquest/test/profile_repository_test.dart",
+        "name":  "Perfiles aislados y permiso limitado a la cuenta activa",
+        "result":  "success",
+        "skipped":  false
+    },
+    {
+        "suite":  "E:/EcoQuest/ecoquest/test/profile_repository_test.dart",
+        "name":  "Fallo de escritura conserva el perfil y permite reintentar",
+        "result":  "success",
+        "skipped":  false
+    },
+    {
+        "suite":  "E:/EcoQuest/ecoquest/test/profile_repository_test.dart",
+        "name":  "JSON dañado se conserva y los nombres vacíos se rechazan",
+        "result":  "success",
+        "skipped":  false
+    },
+    {
+        "suite":  "E:/EcoQuest/ecoquest/test/profile_repository_test.dart",
+        "name":  "Un rol añadido al JSON no concede permisos administrativos",
+        "result":  "success",
+        "skipped":  false
+    },
+    {
+        "suite":  "E:/EcoQuest/ecoquest/test/profile_repository_test.dart",
+        "name":  "Contraseña verifica clave actual, validación y cuenta; alcance solo de ejecución",
+        "result":  "success",
+        "skipped":  false
+    },
+    {
+        "suite":  "E:/EcoQuest/ecoquest/test/eco_points_screen_test.dart",
+        "name":  "Rutas administrativas protegen el historial de otros ciudadanos",
+        "result":  "success",
+        "skipped":  false
+    },
+    {
+        "suite":  "E:/EcoQuest/ecoquest/test/eco_points_screen_test.dart",
+        "name":  "Mis EcoPuntos adaptable a Size(320.0, 568.0) con texto ampliado",
+        "result":  "success",
+        "skipped":  false
+    },
+    {
+        "suite":  "E:/EcoQuest/ecoquest/test/eco_points_screen_test.dart",
+        "name":  "Mis EcoPuntos adaptable a Size(412.0, 915.0) con texto ampliado",
+        "result":  "success",
+        "skipped":  false
+    },
+    {
+        "suite":  "E:/EcoQuest/ecoquest/test/eco_points_screen_test.dart",
+        "name":  "Mis EcoPuntos adaptable a Size(1024.0, 768.0) con texto ampliado",
+        "result":  "success",
+        "skipped":  false
+    },
+    {
+        "suite":  "E:/EcoQuest/ecoquest/test/qa_regression_test.dart",
+        "name":  "QA: registro rechaza entradas inválidas también al invocar el servicio",
+        "result":  "success",
+        "skipped":  false
+    },
+    {
+        "suite":  "E:/EcoQuest/ecoquest/test/qa_regression_test.dart",
+        "name":  "QA: historial con débitos superiores a créditos se rechaza al cargar",
+        "result":  "success",
+        "skipped":  false
+    },
+    {
+        "suite":  "E:/EcoQuest/ecoquest/test/qa_regression_test.dart",
+        "name":  "QA: favoritos concurrentes conservan ambas modificaciones",
+        "result":  "success",
+        "skipped":  false
+    },
+    {
+        "suite":  "E:/EcoQuest/ecoquest/test/profile_screen_test.dart",
+        "name":  "Perfil ciudadano refleja saldo validado, guarda nombre y foto, conserva rol",
+        "result":  "success",
+        "skipped":  false
+    },
+    {
+        "suite":  "E:/EcoQuest/ecoquest/test/profile_screen_test.dart",
+        "name":  "Administrador muestra indicadores globales y permisos sin cambiar su rol",
+        "result":  "success",
+        "skipped":  false
+    },
+    {
+        "suite":  "E:/EcoQuest/ecoquest/test/profile_screen_test.dart",
+        "name":  "Cambio de contraseña verifica clave y confirmación, cierre regresa al acceso",
+        "result":  "success",
+        "skipped":  false
+    },
+    {
+        "suite":  "E:/EcoQuest/ecoquest/test/profile_screen_test.dart",
+        "name":  "Perfil false adaptable a Size(320.0, 568.0) con texto ampliado",
+        "result":  "success",
+        "skipped":  false
+    },
+    {
+        "suite":  "E:/EcoQuest/ecoquest/test/profile_screen_test.dart",
+        "name":  "Perfil false adaptable a Size(412.0, 915.0) con texto ampliado",
+        "result":  "success",
+        "skipped":  false
+    },
+    {
+        "suite":  "E:/EcoQuest/ecoquest/test/profile_screen_test.dart",
+        "name":  "Perfil false adaptable a Size(1024.0, 768.0) con texto ampliado",
+        "result":  "success",
+        "skipped":  false
+    },
+    {
+        "suite":  "E:/EcoQuest/ecoquest/test/profile_screen_test.dart",
+        "name":  "Perfil true adaptable a Size(320.0, 568.0) con texto ampliado",
+        "result":  "success",
+        "skipped":  false
+    },
+    {
+        "suite":  "E:/EcoQuest/ecoquest/test/profile_screen_test.dart",
+        "name":  "Perfil true adaptable a Size(412.0, 915.0) con texto ampliado",
+        "result":  "success",
+        "skipped":  false
+    },
+    {
+        "suite":  "E:/EcoQuest/ecoquest/test/profile_screen_test.dart",
+        "name":  "Perfil true adaptable a Size(1024.0, 768.0) con texto ampliado",
+        "result":  "success",
+        "skipped":  false
+    },
+    {
+        "suite":  "E:/EcoQuest/ecoquest/test/recycling_guide_repository_test.dart",
+        "name":  "Ediciones concurrentes se combinan y persisten para el ciudadano",
+        "result":  "success",
+        "skipped":  false
+    },
+    {
+        "suite":  "E:/EcoQuest/ecoquest/test/recycling_guide_repository_test.dart",
+        "name":  "Ciudadano y vista de ciudadano no pueden escribir",
+        "result":  "success",
+        "skipped":  false
+    },
+    {
+        "suite":  "E:/EcoQuest/ecoquest/test/recycling_guide_repository_test.dart",
+        "name":  "Fallo de guardado conserva el contenido y permite reintento",
+        "result":  "success",
+        "skipped":  false
+    },
+    {
+        "suite":  "E:/EcoQuest/ecoquest/test/recycling_guide_repository_test.dart",
+        "name":  "Datos dañados no se sobrescriben y validación rechaza campos vacíos",
+        "result":  "success",
+        "skipped":  false
+    },
+    {
+        "suite":  "E:/EcoQuest/ecoquest/test/rewards_repository_test.dart",
+        "name":  "Catálogo inicial exacto y saldo cero sin actividades ficticias",
+        "result":  "success",
+        "skipped":  false
+    },
+    {
+        "suite":  "E:/EcoQuest/ecoquest/test/rewards_repository_test.dart",
+        "name":  "Canje atómico, código único y reintentos idempotentes",
+        "result":  "success",
+        "skipped":  false
+    },
+    {
+        "suite":  "E:/EcoQuest/ecoquest/test/rewards_repository_test.dart",
+        "name":  "Escritura fallida no separa stock y saldo, reintento crea un solo canje",
+        "result":  "success",
+        "skipped":  false
+    },
+    {
+        "suite":  "E:/EcoQuest/ecoquest/test/rewards_repository_test.dart",
+        "name":  "Última unidad y saldo no pueden gastarse dos veces en operaciones concurrentes",
+        "result":  "success",
+        "skipped":  false
+    },
+    {
+        "suite":  "E:/EcoQuest/ecoquest/test/rewards_repository_test.dart",
+        "name":  "Edición obsoleta no restaura stock; precio e inactividad se validan al confirmar",
+        "result":  "success",
+        "skipped":  false
+    },
+    {
+        "suite":  "E:/EcoQuest/ecoquest/test/rewards_repository_test.dart",
+        "name":  "Permisos, aislamiento y entrega idempotente sin otro descuento",
+        "result":  "success",
+        "skipped":  false
+    },
+    {
+        "suite":  "E:/EcoQuest/ecoquest/test/rewards_repository_test.dart",
+        "name":  "Configuración y canje concurrentes preservan ambos cambios",
+        "result":  "success",
+        "skipped":  false
+    },
+    {
+        "suite":  "E:/EcoQuest/ecoquest/test/rewards_repository_test.dart",
+        "name":  "Crear, editar y desactivar recompensa persiste sin alterar productos anteriores",
+        "result":  "success",
+        "skipped":  false
+    },
+    {
+        "suite":  "E:/EcoQuest/ecoquest/test/recycling_guide_test.dart",
+        "name":  "Categorías 2-2-1, contenido dinámico y navegación de ciudadano",
+        "result":  "success",
+        "skipped":  false
+    },
+    {
+        "suite":  "E:/EcoQuest/ecoquest/test/rewards_screen_test.dart",
+        "name":  "Las cuatro fotografías JPEG existen y contienen imágenes reales",
+        "result":  "success",
+        "skipped":  false
+    },
+    {
+        "suite":  "E:/EcoQuest/ecoquest/test/validators_test.dart",
+        "name":  "El registro requiere nombre y contraseña con mayúscula y número",
+        "result":  "success",
+        "skipped":  false
+    },
+    {
+        "suite":  "E:/EcoQuest/ecoquest/test/validators_test.dart",
+        "name":  "Valida correo requerido, formato y espacios exteriores",
+        "result":  "success",
+        "skipped":  false
+    },
+    {
+        "suite":  "E:/EcoQuest/ecoquest/test/validators_test.dart",
+        "name":  "Requiere contraseña con al menos ocho caracteres",
+        "result":  "success",
+        "skipped":  false
+    },
+    {
+        "suite":  "E:/EcoQuest/ecoquest/test/register_screen_test.dart",
+        "name":  "Registro sin errores iniciales y validación de campos obligatorios",
+        "result":  "success",
+        "skipped":  false
+    },
+    {
+        "suite":  "E:/EcoQuest/ecoquest/test/register_screen_test.dart",
+        "name":  "Los indicadores se actualizan al escribir y borrar",
+        "result":  "success",
+        "skipped":  false
+    },
+    {
+        "suite":  "E:/EcoQuest/ecoquest/test/register_screen_test.dart",
+        "name":  "Rechaza correo inválido sin validar campos sin interacción",
+        "result":  "success",
+        "skipped":  false
+    },
+    {
+        "suite":  "E:/EcoQuest/ecoquest/test/register_screen_test.dart",
+        "name":  "Revalida confirmación al cambiar la contraseña original",
+        "result":  "success",
+        "skipped":  false
+    },
+    {
+        "suite":  "E:/EcoQuest/ecoquest/test/recycling_guide_test.dart",
+        "name":  "Administrador edita, cancela y previsualiza sin cambiar de rol",
+        "result":  "success",
+        "skipped":  false
+    },
+    {
+        "suite":  "E:/EcoQuest/ecoquest/test/register_screen_test.dart",
+        "name":  "Muestra y oculta ambas contraseñas por separado",
+        "result":  "success",
+        "skipped":  false
+    },
+    {
+        "suite":  "E:/EcoQuest/ecoquest/test/recycling_guide_test.dart",
+        "name":  "Perder el rol deshabilita un editor abierto",
+        "result":  "success",
+        "skipped":  false
+    },
+    {
+        "suite":  "E:/EcoQuest/ecoquest/test/register_screen_test.dart",
+        "name":  "Datos válidos muestran integración pendiente sin crear cuenta",
+        "result":  "success",
+        "skipped":  false
+    },
+    {
+        "suite":  "E:/EcoQuest/ecoquest/test/rewards_screen_test.dart",
+        "name":  "Cuatro productos, cuadrícula de dos columnas y controles deshabilitados sin puntos",
+        "result":  "success",
+        "skipped":  false
+    },
+    {
+        "suite":  "E:/EcoQuest/ecoquest/test/register_screen_test.dart",
+        "name":  "Pantalla pequeña con teclado y texto ampliado sin desbordamientos",
+        "result":  "success",
+        "skipped":  false
+    },
+    {
+        "suite":  "E:/EcoQuest/ecoquest/test/recycling_guide_test.dart",
+        "name":  "Guía adaptable con texto ampliado a Size(320.0, 568.0)",
+        "result":  "success",
+        "skipped":  false
+    },
+    {
+        "suite":  "E:/EcoQuest/ecoquest/test/recycling_guide_test.dart",
+        "name":  "Guía adaptable con texto ampliado a Size(412.0, 915.0)",
+        "result":  "success",
+        "skipped":  false
+    },
+    {
+        "suite":  "E:/EcoQuest/ecoquest/test/widget_test.dart",
+        "name":  "Credenciales erróneas no permiten acceder al inicio",
+        "result":  "success",
+        "skipped":  false
+    },
+    {
+        "suite":  "E:/EcoQuest/ecoquest/test/recycling_guide_test.dart",
+        "name":  "Guía adaptable con texto ampliado a Size(1024.0, 768.0)",
+        "result":  "success",
+        "skipped":  false
+    },
+    {
+        "suite":  "E:/EcoQuest/ecoquest/test/rewards_screen_test.dart",
+        "name":  "Confirmación, cancelación y canje actualizan saldo, stock e historial",
+        "result":  "success",
+        "skipped":  false
+    },
+    {
+        "suite":  "E:/EcoQuest/ecoquest/test/widget_test.dart",
+        "name":  "Admin conserva rol en navegación y cerrar sesión permite entrar como ciudadano",
+        "result":  "success",
+        "skipped":  false
+    },
+    {
+        "suite":  "E:/EcoQuest/ecoquest/test/widget_test.dart",
+        "name":  "Muestra el formulario y valida campos vacíos",
+        "result":  "success",
+        "skipped":  false
+    },
+    {
+        "suite":  "E:/EcoQuest/ecoquest/test/widget_test.dart",
+        "name":  "Permite mostrar y ocultar la contraseña",
+        "result":  "success",
+        "skipped":  false
+    },
+    {
+        "suite":  "E:/EcoQuest/ecoquest/test/widget_test.dart",
+        "name":  "El formulario válido permite el acceso simulado al inicio",
+        "result":  "success",
+        "skipped":  false
+    },
+    {
+        "suite":  "E:/EcoQuest/ecoquest/test/rewards_screen_test.dart",
+        "name":  "Crear recompensa reutiliza galería y persistencia del servicio de fotos",
+        "result":  "success",
+        "skipped":  false
+    },
+    {
+        "suite":  "E:/EcoQuest/ecoquest/test/widget_test.dart",
+        "name":  "Se adapta a pantalla pequeña y teclado visible",
+        "result":  "success",
+        "skipped":  false
+    },
+    {
+        "suite":  "E:/EcoQuest/ecoquest/test/widget_test.dart",
+        "name":  "Valida solo el campo editado antes de enviar",
+        "result":  "success",
+        "skipped":  false
+    },
+    {
+        "suite":  "E:/EcoQuest/ecoquest/test/rewards_screen_test.dart",
+        "name":  "Administrador consulta canjes y confirma entrega sin otro descuento",
+        "result":  "success",
+        "skipped":  false
+    },
+    {
+        "suite":  "E:/EcoQuest/ecoquest/test/widget_test.dart",
+        "name":  "Recuperación provisional y navegación al registro",
+        "result":  "success",
+        "skipped":  false
+    },
+    {
+        "suite":  "E:/EcoQuest/ecoquest/test/rewards_screen_test.dart",
+        "name":  "Pérdida de rol bloquea el editor abierto sin guardar",
+        "result":  "success",
+        "skipped":  false
+    },
+    {
+        "suite":  "E:/EcoQuest/ecoquest/test/rewards_screen_test.dart",
+        "name":  "Historial filtra por estado y mes/año usando los registros locales",
+        "result":  "success",
+        "skipped":  false
+    },
+    {
+        "suite":  "E:/EcoQuest/ecoquest/test/rewards_screen_test.dart",
+        "name":  "Catálogo e historial adaptables con texto ampliado en Size(320.0, 568.0)",
+        "result":  "success",
+        "skipped":  false
+    },
+    {
+        "suite":  "E:/EcoQuest/ecoquest/test/rewards_screen_test.dart",
+        "name":  "Catálogo e historial adaptables con texto ampliado en Size(412.0, 915.0)",
+        "result":  "success",
+        "skipped":  false
+    },
+    {
+        "suite":  "E:/EcoQuest/ecoquest/test/rewards_screen_test.dart",
+        "name":  "Catálogo e historial adaptables con texto ampliado en Size(1024.0, 768.0)",
+        "result":  "success",
+        "skipped":  false
+    }
+]

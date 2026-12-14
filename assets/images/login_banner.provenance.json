@@ -1,0 +1,15 @@
+{
+  "resource": "login_banner.png",
+  "type": "original provisional geometric illustration",
+  "createdFor": "EcoQuest",
+  "generator": "docs/publication/generate-original-banner.ps1",
+  "technique": "System.Drawing primitives; no external images, fonts or icons",
+  "dimensions": [
+    272,
+    110
+  ],
+  "sha256": "9d8865671a03891afaebd03de17757f27e1d837986c88cfb8e4bbeb3ba88b8c4",
+  "publicationAuthorized": true,
+  "predecessor": "Pinterest-derived predecessor retained privately, excluded from Git; original license unknown",
+  "projectLicense": "No explicit project license granted"
+}

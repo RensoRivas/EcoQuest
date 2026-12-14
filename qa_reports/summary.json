@@ -1,0 +1,44 @@
+{
+  "project": "E:\\EcoQuest\\ecoquest",
+  "date": "2026-12-11",
+  "timezone": "America/Lima",
+  "overall_approval": false,
+  "distinct_final_cases": {"total": 153, "passed": 152, "failed": 1, "skipped": 0},
+  "local_final": {
+    "total": 150, "passed": 150, "failed": 0, "skipped": 0,
+    "unit_and_service_cases": 53, "widget_cases": 97,
+    "evidence": "tests_final.jsonl", "inventory": "test_inventory.json"
+  },
+  "local_initial": {"total": 132, "passed": 131, "failed": 1, "evidence": "tests_initial.jsonl"},
+  "android": {
+    "device": "emulator-5554", "api": 37,
+    "distinct_cases": 3, "passed": 2, "failed": 1,
+    "executions_including_gps_retries": 5,
+    "passed_executions": 2, "failed_executions": 3,
+    "flow": {"passed": true, "evidence": "android_flow.jsonl"},
+    "restart": {"passed": true, "evidence": "android_restart.jsonl", "first_pid": 19850, "new_pid": 21026},
+    "native_gps": {"passed": false, "attempts": 3, "reason": "LocationService timeout", "evidence": ["android_gps.jsonl", "android_gps_retry.jsonl", "android_gps_configured.jsonl"]},
+    "observed_qa_balance": 900,
+    "observed_qa_historical_points": 1000,
+    "observed_qa_reward_stock": 14
+  },
+  "pub_get": {"passed": true, "evidence": "pub_get_final.log"},
+  "analyze": {"passed": true, "issues": 0, "evidence": "analyze_final.log"},
+  "debug_apk": {
+    "passed": true, "evidence": "apk_final.log", "entrypoint": "lib/main.dart",
+    "path": "build/app/outputs/flutter-apk/app-debug.apk", "size_bytes": 245792074,
+    "sha256": "463236374BF9B6D39CE1506F16671EA17184D0DE981C8390F4337B6DA0BEF71C",
+    "normal_app_installed_after_integration": true, "install_evidence": "install_final.log"
+  },
+  "verified_business_fixes": ["service registration validation", "overdrawn ledger rejected during load", "serialized concurrent favorites"],
+  "unverified_external_interactions": ["native GPS success", "system gallery/camera picker", "network map tiles", "external sharing/navigation", "physical devices", "release build"],
+  "audit_incident": {
+    "first_android_test_uninstalled_package": true,
+    "previous_private_emulator_data_backup_exists": false,
+    "previous_private_emulator_data_preservation_or_recovery_claimed": false,
+    "evidence": "android_incident.txt"
+  },
+  "gradle_ndk_modified": false,
+  "visual_design_modified": false,
+  "ataraxia_modified": false
+}

@@ -1,0 +1,157 @@
+{
+  "projectRef": "stbdmqbhjwwzixivehdn",
+  "remoteOperations": "read-only",
+  "currentUser": "supabase_read_only_user",
+  "executed": 27,
+  "passed": 27,
+  "failed": 0,
+  "pending": 0,
+  "effectiveChecks": {
+    "schemas": 6,
+    "tables": 912,
+    "columns": 3048,
+    "functions": 114
+  },
+  "results": [
+    {
+      "id": "ACL01",
+      "name": "All catalog arrays are complete and non-null",
+      "result": "passed"
+    },
+    {
+      "id": "ACL02",
+      "name": "Exactly the seven validated migrations remain recorded",
+      "result": "passed"
+    },
+    {
+      "id": "ACL03",
+      "name": "Seven canonical migration hashes remain unchanged",
+      "result": "passed"
+    },
+    {
+      "id": "ACL04",
+      "name": "Effective schema grants match migration 005",
+      "result": "passed"
+    },
+    {
+      "id": "ACL05",
+      "name": "All effective table grants match the 005 whitelist",
+      "result": "passed"
+    },
+    {
+      "id": "ACL06",
+      "name": "All effective column grants match the 005 whitelist",
+      "result": "passed"
+    },
+    {
+      "id": "ACL07",
+      "name": "No PUBLIC grants on own schemas, relations, columns or functions",
+      "result": "passed"
+    },
+    {
+      "id": "ACL08",
+      "name": "Role inheritance adds no unexpected reachable roles",
+      "result": "passed"
+    },
+    {
+      "id": "ACL09",
+      "name": "Client roles are neither owners, superusers nor RLS bypass roles",
+      "result": "passed"
+    },
+    {
+      "id": "ACL10",
+      "name": "Service role BYPASSRLS does not confer own-schema object ACLs",
+      "result": "passed"
+    },
+    {
+      "id": "ACL11",
+      "name": "Protected tables and columns have no direct client writes",
+      "result": "passed"
+    },
+    {
+      "id": "ACL12",
+      "name": "Only display_name and avatar_photo_id are editable profile columns",
+      "result": "passed"
+    },
+    {
+      "id": "ACL13",
+      "name": "Private tables have no client read/write privilege",
+      "result": "passed"
+    },
+    {
+      "id": "ACL14",
+      "name": "RPC execution exactly matches 15 public RPC and five private helpers",
+      "result": "passed"
+    },
+    {
+      "id": "ACL15",
+      "name": "Dangerous private actor/import/trigger routines cannot be called by clients",
+      "result": "passed"
+    },
+    {
+      "id": "ACL16",
+      "name": "All 38 remote function definitions match the audited local stack",
+      "result": "passed"
+    },
+    {
+      "id": "ACL17",
+      "name": "SECURITY DEFINER functions pin search_path",
+      "result": "passed"
+    },
+    {
+      "id": "ACL18",
+      "name": "Administrative RPCs use actor(true) and current database role lookup",
+      "result": "passed"
+    },
+    {
+      "id": "ACL19",
+      "name": "RLS is enabled on all 34 own tables",
+      "result": "passed"
+    },
+    {
+      "id": "ACL20",
+      "name": "Four views honor invoker grants and RLS",
+      "result": "passed"
+    },
+    {
+      "id": "ACL21",
+      "name": "All 39 own and Storage policies match the audited local definitions",
+      "result": "passed"
+    },
+    {
+      "id": "ACL22",
+      "name": "Admin-only direct edits/deletes are guarded by RLS",
+      "result": "passed"
+    },
+    {
+      "id": "ACL23",
+      "name": "Own-profile and favorite policies bind auth.uid with active user checks",
+      "result": "passed"
+    },
+    {
+      "id": "ACL24",
+      "name": "Owner/admin read policies do not permit protected writes",
+      "result": "passed"
+    },
+    {
+      "id": "ACL25",
+      "name": "Storage policies target authenticated callers and vetted helpers, no UPDATE",
+      "result": "passed"
+    },
+    {
+      "id": "ACL26",
+      "name": "Data API is in sync with only public, graphql_public, ecoquest declared",
+      "result": "passed"
+    },
+    {
+      "id": "ACL27",
+      "name": "Auth user count is observed without assuming the project is empty",
+      "result": "passed"
+    }
+  ],
+  "limitations": [
+    "No real remote user sessions or mutation tests: no accounts created; static definitions and effective ACL checks only.",
+    "Prior local 93-test audit remains distinct; it was not repeated on Cloud."
+  ],
+  "observedAuthUsers": 1
+}

@@ -1,0 +1,61 @@
+﻿{
+    "project":  "E:\\EcoQuest\\ecoquest",
+    "date":  "2026-12-11",
+    "executedDistinctCases":  163,
+    "passed":  163,
+    "failed":  0,
+    "skipped":  0,
+    "localCases":  156,
+    "androidCases":  7,
+    "pendingManualChecks":  [
+                                "GPS en telÃ©fono Android fÃ­sico, fuera del emulador"
+                            ],
+    "pendingCount":  1,
+    "preservation":  {
+                         "originalEntries":  7,
+                         "changedOrMissing":  0,
+                         "currentEntries":  9
+                     },
+    "originalPhotoIntegrity":  {
+                                   "value":  [
+                                                 {
+                                                     "path":  {
+                                                                  "value":  "app_flutter/ecopoint_photos/1797019241985986.jpg",
+                                                                  "PSPath":  "E:\\EcoQuest\\ecoquest\\qa_reports\\final_review\\backup_members.txt",
+                                                                  "PSParentPath":  "E:\\EcoQuest\\ecoquest\\qa_reports\\final_review",
+                                                                  "PSChildName":  "backup_members.txt",
+                                                                  "PSDrive":  "E",
+                                                                  "PSProvider":  "Microsoft.PowerShell.Core\\FileSystem",
+                                                                  "ReadCount":  10
+                                                              },
+                                                     "sha256Before":  "042675D0608A79BF636C0A59D8B8FF252351D4EB9A22E171DE07B76A8E8368C8",
+                                                     "sha256After":  "042675D0608A79BF636C0A59D8B8FF252351D4EB9A22E171DE07B76A8E8368C8",
+                                                     "unchanged":  true
+                                                 },
+                                                 {
+                                                     "path":  {
+                                                                  "value":  "app_flutter/ecopoint_photos/1797019281163113.jpg",
+                                                                  "PSPath":  "E:\\EcoQuest\\ecoquest\\qa_reports\\final_review\\backup_members.txt",
+                                                                  "PSParentPath":  "E:\\EcoQuest\\ecoquest\\qa_reports\\final_review",
+                                                                  "PSChildName":  "backup_members.txt",
+                                                                  "PSDrive":  "E",
+                                                                  "PSProvider":  "Microsoft.PowerShell.Core\\FileSystem",
+                                                                  "ReadCount":  11
+                                                              },
+                                                     "sha256Before":  "042675D0608A79BF636C0A59D8B8FF252351D4EB9A22E171DE07B76A8E8368C8",
+                                                     "sha256After":  "042675D0608A79BF636C0A59D8B8FF252351D4EB9A22E171DE07B76A8E8368C8",
+                                                     "unchanged":  true
+                                                 }
+                                             ],
+                                   "Count":  2
+                               },
+    "backup":  "qa_reports/final_review/emulator_before.tar",
+    "uninstallPerformed":  false,
+    "apk":  {
+                "path":  "E:\\EcoQuest\\ecoquest\\build\\app\\outputs\\flutter-apk\\app-debug.apk",
+                "bytes":  245792306,
+                "sha256":  "D4AC34063638CB06CD93B155DD8D407E031278371D4498B01618EC5C1E13D2A4",
+                "entrypoint":  "lib/main.dart",
+                "buildLog":  "apk_final.log"
+            }
+}

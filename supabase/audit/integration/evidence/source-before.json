@@ -1,0 +1,398 @@
+[
+  {
+    "file": "lib\\core\\validators.dart",
+    "sha256": "0dfa6412447fef8437344477239c45dfd81445def8bb803d3a0270425ca4010f"
+  },
+  {
+    "file": "lib\\main.dart",
+    "sha256": "f3195d7bc1d14b6220d8bba086eb774237cbf74676e2a79b6f895190b0a262bc"
+  },
+  {
+    "file": "lib\\models\\.gitkeep",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "file": "lib\\models\\app_user.dart",
+    "sha256": "76fa38473199db440e06cfc22dff181d0235867b908e1bc623839d0e1d9b726e"
+  },
+  {
+    "file": "lib\\models\\collection.dart",
+    "sha256": "8c42f0430f1d171301ebc1e10996e8d120ece5035fcd422707984652b0a37d44"
+  },
+  {
+    "file": "lib\\models\\ecopoint.dart",
+    "sha256": "f89ebfa8d979e479530c8f9b52786602e2008430e53d0f45998050e191464921"
+  },
+  {
+    "file": "lib\\models\\eco_points.dart",
+    "sha256": "b66c8b2e33ce7dee1953e3e2d0808533219347f485b6343bf08c0b6d1491fada"
+  },
+  {
+    "file": "lib\\models\\home_data.dart",
+    "sha256": "5b3159150382642588e09d78f4ced8296a2c561c1fd35c0e7a6055f320d1c783"
+  },
+  {
+    "file": "lib\\models\\recycling_guide.dart",
+    "sha256": "e947c97131304a0efd7ef085fd3a51e7b22b4fe9eda97946075a23665ff0087c"
+  },
+  {
+    "file": "lib\\models\\reward.dart",
+    "sha256": "ec29e710950479aa973cc8ecea21b7129d617fd258320eb1d9eb2ccd68b1b310"
+  },
+  {
+    "file": "lib\\models\\user_profile.dart",
+    "sha256": "9d573a6c220f9e2b5cccc88d55afc6f3428a38737ca6c865f91e2d49d20a8eed"
+  },
+  {
+    "file": "lib\\routes\\app_routes.dart",
+    "sha256": "208b1b5c54676c8064fb07460c3c7fc2e786b4a23b71419209f005c72577ad69"
+  },
+  {
+    "file": "lib\\screens\\collection_availability_screen.dart",
+    "sha256": "b6c786a2441d0bb3ab7fd0797961c458da26c8951db3175c49afd32335a129bd"
+  },
+  {
+    "file": "lib\\screens\\collection_detail_screen.dart",
+    "sha256": "844d063124cf7e382f7bfb4d57f28857a7068ac551cb4421afa616b4d9ab65af"
+  },
+  {
+    "file": "lib\\screens\\collection_requests_screen.dart",
+    "sha256": "a5a26b6cecb2ee8867127a3b6c91300bdbde88d3a2d1572dcbecaebcf8374de3"
+  },
+  {
+    "file": "lib\\screens\\collection_schedule_screen.dart",
+    "sha256": "30ea1b95de5c93fdf7ca7acf1fdf28202361346b68f3f0d55b194a82d096bc86"
+  },
+  {
+    "file": "lib\\screens\\collection_screen.dart",
+    "sha256": "999e8de3845282aaa3e2fc2e5c69cec9141ce4c195a4b326a906de3f793fff22"
+  },
+  {
+    "file": "lib\\screens\\ecopoints_screen.dart",
+    "sha256": "b3514efe0e771f808612a37fd0a1be8db785f7372fbc01e57501eb4dd0e3e8d3"
+  },
+  {
+    "file": "lib\\screens\\ecopoint_detail_screen.dart",
+    "sha256": "b010faa3af60e2fc266482d3336e792668d6d0203dbdac3d5265d67aaf550ce5"
+  },
+  {
+    "file": "lib\\screens\\ecopoint_form_screen.dart",
+    "sha256": "7c0215223ea33569a234e9f2a141f7edea2dfed1ff9c84accef190299f086773"
+  },
+  {
+    "file": "lib\\screens\\eco_points_history_screen.dart",
+    "sha256": "a2b2d0c0f0e0f9c65048f631ae3e1411ef2cfe7ec29e756c0e5d9d5fb66704cc"
+  },
+  {
+    "file": "lib\\screens\\eco_points_screen.dart",
+    "sha256": "9b38258177aadae2425f63d71b6e4608ba2ecf6d9b6c3864bcec26276f15baaa"
+  },
+  {
+    "file": "lib\\screens\\home_screen.dart",
+    "sha256": "1b451198ec05aa9f8bdcd9069fe89022b53000f48d98bd6753487ceda234fac5"
+  },
+  {
+    "file": "lib\\screens\\login_screen.dart",
+    "sha256": "6cd23bbe364d7268a9306b34c2ae1b680aef98de8bb09a753a2486d2e608cd91"
+  },
+  {
+    "file": "lib\\screens\\module_placeholder_screen.dart",
+    "sha256": "7363b20dc8b4e1cfd0f9788ec3857227c1c34c14c112d74793a5e1bb2e6411dc"
+  },
+  {
+    "file": "lib\\screens\\profile_screen.dart",
+    "sha256": "2bb104ff13ccf0b504f33f36a66b11dda76f5693c82b715175871988f57c3052"
+  },
+  {
+    "file": "lib\\screens\\recycling_guide_screen.dart",
+    "sha256": "7ce0df7ab57686d36c9af5a742415ccbf3b485a317e40afb8a8607fceddd3bdd"
+  },
+  {
+    "file": "lib\\screens\\register_screen.dart",
+    "sha256": "486e439dcecbe72f01c01392f241d49139cd2efb30d05d7ba2fbb95fc692e9ea"
+  },
+  {
+    "file": "lib\\screens\\rewards_catalog_screen.dart",
+    "sha256": "fa3c37e0bd179ae06b39d0408351acb57239bef5f9fcb4ba13dd34b46e7f945f"
+  },
+  {
+    "file": "lib\\screens\\rewards_destination_screen.dart",
+    "sha256": "b97065e0baa3ed9e7009949279517007e2769effd5c59e113697955d4d8d2549"
+  },
+  {
+    "file": "lib\\services\\.gitkeep",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "file": "lib\\services\\app_services.dart",
+    "sha256": "e6a48fb171af9d866ccd65638abc022b386e5061da1568683e44e7ddb1dcef43"
+  },
+  {
+    "file": "lib\\services\\collection_demo_data.dart",
+    "sha256": "400469bf10b0aa8c4219437d971b736388575eda32510cbf380e35e520f95534"
+  },
+  {
+    "file": "lib\\services\\collection_repository.dart",
+    "sha256": "4b287e532d27e4139167b91607635e1db2b6cd2c80c2408c91c4bf327fab31c3"
+  },
+  {
+    "file": "lib\\services\\ecopoint_demo_data.dart",
+    "sha256": "e8294c4a681eb8af9a8643dbccb29e3bb745524d3e36a5197672d15b1cdf4cd4"
+  },
+  {
+    "file": "lib\\services\\ecopoint_photo_service.dart",
+    "sha256": "ef932504288004b07f49eda43710aa7dd89575c50b62169f48416cba82b97f2e"
+  },
+  {
+    "file": "lib\\services\\ecopoint_repository.dart",
+    "sha256": "70e798cd0b5deef9d5e3ca2b6b5e6f5bbea4fd2eca30930afe65b4f0ec7d346e"
+  },
+  {
+    "file": "lib\\services\\ecopoint_share_service.dart",
+    "sha256": "1673cd055400c55890a6e33be313a8f05aef3f5c8e52160d83d42ab5d682179f"
+  },
+  {
+    "file": "lib\\services\\eco_points_repository.dart",
+    "sha256": "afa76dd8fbb4ff5a101556f8b9ba0767e8bd9841c2de52f7fc888365b5ad9416"
+  },
+  {
+    "file": "lib\\services\\home_demo_data.dart",
+    "sha256": "f1d77ebe3135713e131713359adc745567f9b9b38634241b0b880175e17fdf0b"
+  },
+  {
+    "file": "lib\\services\\local_store.dart",
+    "sha256": "380a0209a9f3481b612c8418152658b26ae93f1e4ded52155dbdadbfde45edc6"
+  },
+  {
+    "file": "lib\\services\\location_service.dart",
+    "sha256": "c0da1165bd261d1e167a336006cdd7fe34a4d7446ad83259704b427ca4159edb"
+  },
+  {
+    "file": "lib\\services\\profile_repository.dart",
+    "sha256": "232b604d6434058f016c953730e0c50213e8fc9ec6ecaf3902c0d19bd8738931"
+  },
+  {
+    "file": "lib\\services\\prototype_session.dart",
+    "sha256": "ddf221b96b18d991ab9e0225b5d9142072162b5394123308e52754d3e28f2bc6"
+  },
+  {
+    "file": "lib\\services\\recycling_guide_data.dart",
+    "sha256": "b757e3095946756c9d374ad69e9d0edd462800d07f698fccfaf6140666851e2a"
+  },
+  {
+    "file": "lib\\services\\recycling_guide_repository.dart",
+    "sha256": "4f2126bfe6485ba6a4853983e8971c3f4d02874f00790d1fb1af2a2b28e21608"
+  },
+  {
+    "file": "lib\\services\\rewards_demo_data.dart",
+    "sha256": "c5c2c9e4e72fd2ce16f6d4235d1335b646872476af90cfda1d76b7418a8343be"
+  },
+  {
+    "file": "lib\\theme\\app_colors.dart",
+    "sha256": "83c8765a5992532a8ab9f06e9e820a6541766d4570d4163168fd4c364298b371"
+  },
+  {
+    "file": "lib\\theme\\app_theme.dart",
+    "sha256": "6538558139daa580247a8f837509dbe2e48b98cb31a6464d4b7400fcbf4249d3"
+  },
+  {
+    "file": "lib\\widgets\\brand_header.dart",
+    "sha256": "6fd1634d49560bcda62a5ca690221ee27ab70c0432523d9a5df701302d52e91f"
+  },
+  {
+    "file": "lib\\widgets\\collection_calendar.dart",
+    "sha256": "4d34d18c76b1ac3891a30920c5d3299ed9aff186ca524ca5af8177f764cae1e4"
+  },
+  {
+    "file": "lib\\widgets\\collection_components.dart",
+    "sha256": "27cb5d919e23b396bef0d807520b22133922f4dac220550d44e9ce74d59ccf92"
+  },
+  {
+    "file": "lib\\widgets\\collection_truck_illustration.dart",
+    "sha256": "9bc2f3fa376fec3e12224dfbf245e1b7d3bc993085ff2499c4c480b2ce0f03e9"
+  },
+  {
+    "file": "lib\\widgets\\daily_tip_card.dart",
+    "sha256": "0f6a7650c568a338c0c57f1b52d6389c71b1379fa333cfa7d09f19173f1a932a"
+  },
+  {
+    "file": "lib\\widgets\\ecopoints_map.dart",
+    "sha256": "473151f8545933ab5e66cacc6c5f692629946849a2f3b46a62268a44f3dc2ab2"
+  },
+  {
+    "file": "lib\\widgets\\ecopoint_card.dart",
+    "sha256": "9491c5eb0672fd14a21d231a0279b522ad973edf13984210b4dfca781b4a20ad"
+  },
+  {
+    "file": "lib\\widgets\\ecopoint_detail_sections.dart",
+    "sha256": "5c6802e9568ee6dd7c833e7a295f5ea34a930759d6cdb3dc2ac1a4985ad04817"
+  },
+  {
+    "file": "lib\\widgets\\ecopoint_photo.dart",
+    "sha256": "b0ee9a024be375d396766bf4ccdec20be88542f239d64fc6603a9d79b56ece40"
+  },
+  {
+    "file": "lib\\widgets\\ecopoint_section_editor.dart",
+    "sha256": "8e52ecc464458c972888a1e1005fe50bbcc1f21ba66d0e19bfe2a4246cd144a7"
+  },
+  {
+    "file": "lib\\widgets\\ecoquest_navigation_bar.dart",
+    "sha256": "1e3dae64a67e3daed98edb89233547ac9566d1e1a4e47061ae770bfe9222f538"
+  },
+  {
+    "file": "lib\\widgets\\eco_points_activity_card.dart",
+    "sha256": "750514a2aa896965cb9f70d1aaae15a59e186be301b9486fbdcfb398e44b8593"
+  },
+  {
+    "file": "lib\\widgets\\eco_points_card.dart",
+    "sha256": "f688af45c84f8db35be808ebfdda64737a47caee893d7c931e64873255496627"
+  },
+  {
+    "file": "lib\\widgets\\eco_points_settings_editor.dart",
+    "sha256": "33999abd3523dab056e3ca25a5424e248dd47025c6889988cf38c4dd6b25ed12"
+  },
+  {
+    "file": "lib\\widgets\\environmental_impact_card.dart",
+    "sha256": "f9f737d56308f91c38ed931bce3cc39b8e9b5b5ec32411fdaf58607e18f2a24b"
+  },
+  {
+    "file": "lib\\widgets\\history_activity_card.dart",
+    "sha256": "0bd72f1b86c3f37293ed35721c9c168fd267525ac0fe45c5dea54e31558e841a"
+  },
+  {
+    "file": "lib\\widgets\\home_card.dart",
+    "sha256": "a498dff64d76638c9272f6697cfc3dedadc0ff9c8555393860332de5a7c97cbf"
+  },
+  {
+    "file": "lib\\widgets\\home_header.dart",
+    "sha256": "ed4a075a2523b71838ca351825dd28bed5567547dd56e38d17090ecffd148e6a"
+  },
+  {
+    "file": "lib\\widgets\\home_shortcuts.dart",
+    "sha256": "e1d7f548fa2bcc06567ce836ebf5e32156a675f34b89a7e0a2850632fc9699f6"
+  },
+  {
+    "file": "lib\\widgets\\login_banner.dart",
+    "sha256": "77f3b60df8242bff6598a1dcaaec90d5e28843fc3d26b11cd8875f77b685c961"
+  },
+  {
+    "file": "lib\\widgets\\login_field.dart",
+    "sha256": "c966cf0fdd7357be80038eecb62fa2978a5bb01836d6cab8f18183433fe29763"
+  },
+  {
+    "file": "lib\\widgets\\password_requirements.dart",
+    "sha256": "2f07d7073b63cf17ea82f985b07d6b550ac8799680baf8b137523f32e7a088f1"
+  },
+  {
+    "file": "lib\\widgets\\profile_avatar.dart",
+    "sha256": "265bc764f743a67ac19950b4a5319c9a0720ab8f8cf55baff80f6ea1c91b3b76"
+  },
+  {
+    "file": "lib\\widgets\\profile_editor.dart",
+    "sha256": "c87d3d72246a788557e81775b5a2fe390ae4a4299c3b03e44b470b99bb2416a0"
+  },
+  {
+    "file": "lib\\widgets\\profile_password_dialog.dart",
+    "sha256": "4284797d61a3d35404294ab5e6bd7bc9ebebbc13665b2a974b8a7b8380b228e4"
+  },
+  {
+    "file": "lib\\widgets\\recycling_bins_illustration.dart",
+    "sha256": "55e9dd3e053c9a269ac50a4eb387ad2c861b055aa76662c31bfc084030ccd2b9"
+  },
+  {
+    "file": "lib\\widgets\\recycling_category_card.dart",
+    "sha256": "c61ce9b3fd8fd9b28d209ec42228f15b51822f67a7b6096ce3114eb0bdb38183"
+  },
+  {
+    "file": "lib\\widgets\\recycling_guide_editor.dart",
+    "sha256": "0320e22f0aef6128dc8ad4e5e1a048da9fc7b2c74cae8d2c4127f58945b07e51"
+  },
+  {
+    "file": "lib\\widgets\\rewards_balance_card.dart",
+    "sha256": "e00a5ea15fd302e06ecf707f8387445f7c7b13989ab25815b3394b08abc38ed7"
+  },
+  {
+    "file": "lib\\widgets\\rewards_page_shell.dart",
+    "sha256": "f7f8425bf8bd7ebc31387d828b0184ac5294aae803abb1c9819fb58be84245a6"
+  },
+  {
+    "file": "lib\\widgets\\reward_editor.dart",
+    "sha256": "5640fad108f724d83682ac52b702131b41eeec2ac16627f275f108556dda6cc5"
+  },
+  {
+    "file": "lib\\widgets\\reward_photo.dart",
+    "sha256": "51e6ec12ed6c6ae0cf9e9b78af763868680fc3d5fd76244cb4c34d5c37e5c9b4"
+  },
+  {
+    "file": "lib\\widgets\\reward_redemption_dialog.dart",
+    "sha256": "7665f0c6905b0641f75036bf682428b0e323f362fefe71222182cf655c91098a"
+  },
+  {
+    "file": "android\\app\\src\\debug\\AndroidManifest.xml",
+    "sha256": "b01a4541a8144c15bc617bab7eb267c99fa1476368fbbda5a12cdbf4e316a34c"
+  },
+  {
+    "file": "android\\app\\src\\main\\AndroidManifest.xml",
+    "sha256": "3fdc433d511bb0eb459750979f249072c4b5f4a20fcda96dce4f64122a6cead5"
+  },
+  {
+    "file": "android\\app\\src\\main\\java\\io\\flutter\\plugins\\GeneratedPluginRegistrant.java",
+    "sha256": "b10c3112cd368fd504634115a8e375804045eddacc67361aacbafba23446cd6b"
+  },
+  {
+    "file": "android\\app\\src\\main\\kotlin\\com\\example\\ecoquest\\MainActivity.kt",
+    "sha256": "ef2f6d3ec638bb4da268828eb5314fa9e7a02d74f8f515d186612793bc76b5bf"
+  },
+  {
+    "file": "android\\app\\src\\main\\res\\drawable\\launch_background.xml",
+    "sha256": "2df60e2cfbee873ce2858088cf003e6b93498f2f568476da437610467ea1a9d7"
+  },
+  {
+    "file": "android\\app\\src\\main\\res\\drawable-v21\\launch_background.xml",
+    "sha256": "dca312ec77de83e43ef70a825c299b51451247286c29167d62f19165750b8793"
+  },
+  {
+    "file": "android\\app\\src\\main\\res\\mipmap-hdpi\\ic_launcher.png",
+    "sha256": "6a7c8f0d703e3682108f9662f813302236240d3f8f638bb391e32bfb96055fef"
+  },
+  {
+    "file": "android\\app\\src\\main\\res\\mipmap-mdpi\\ic_launcher.png",
+    "sha256": "c7c0c0189145e4e32a401c61c9bdc615754b0264e7afae24e834bb81049eaf81"
+  },
+  {
+    "file": "android\\app\\src\\main\\res\\mipmap-xhdpi\\ic_launcher.png",
+    "sha256": "e14aa40904929bf313fded22cf7e7ffcbf1d1aac4263b5ef1be8bfce650397aa"
+  },
+  {
+    "file": "android\\app\\src\\main\\res\\mipmap-xxhdpi\\ic_launcher.png",
+    "sha256": "4d470bf22d5c17d84edc5f82516d1ba8a1c09559cd761cefb792f86d9f52b540"
+  },
+  {
+    "file": "android\\app\\src\\main\\res\\mipmap-xxxhdpi\\ic_launcher.png",
+    "sha256": "3c34e1f298d0c9ea3455d46db6b7759c8211a49e9ec6e44b635fc5c87dfb4180"
+  },
+  {
+    "file": "android\\app\\src\\main\\res\\values\\styles.xml",
+    "sha256": "cca15a99b59380a548bf6a890f7ca5380ee509b1f9bbb2f5f9ec3589fa25c2f7"
+  },
+  {
+    "file": "android\\app\\src\\main\\res\\values-night\\styles.xml",
+    "sha256": "ea763597dc1a84c8034251caee98d7753e0fbf57340ffc94677427de4b537516"
+  },
+  {
+    "file": "android\\app\\src\\profile\\AndroidManifest.xml",
+    "sha256": "b01a4541a8144c15bc617bab7eb267c99fa1476368fbbda5a12cdbf4e316a34c"
+  },
+  {
+    "file": "pubspec.yaml",
+    "sha256": "b7cb99dc925079914aaf3b3d3e07c979bd46b2be60b2db4b4dc97cfe5e9ff233"
+  },
+  {
+    "file": "pubspec.lock",
+    "sha256": "9db20d1a3f40d769f77a9c9024f701159d3e14c02cee12db446fced1291aec95"
+  },
+  {
+    "file": "android/app/build.gradle.kts",
+    "sha256": "37e27188aea992b0dfb46026291859f57910fe62879f60183c7b7fe829837c03"
+  }
+]
